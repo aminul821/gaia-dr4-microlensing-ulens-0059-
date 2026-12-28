@@ -1,0 +1,173 @@
+{
+  "event": "GaiaDR4-ULENS-0059",
+  "source_id": "5842035376687579904",
+  "built_at": "2026-11-13T15:15:18+01:00",
+  "data_release": "Gaia DR4_RC3",
+  "tap_schema": "user_dr4rc3",
+  "citation": "Wyrzykowski et al. (2026) in prep.",
+  "products": [
+    {
+      "event": "GaiaDR4-ULENS-0059",
+      "sourceid": "5842035376687579904",
+      "product": "epoch_photometry",
+      "status": "available",
+      "file": "data/events/GaiaDR4-ULENS-0059/raw/epoch_photometry.csv",
+      "rows": 98,
+      "sha256": "284b6a4af4fbe5e226fca89017ac30660c25a552a0fdd896d484e4caf5d88596",
+      "original_filename": "EPOCH_PHOTOMETRY-Gaia DR4_RC3 5842035376687579904.csv"
+    },
+    {
+      "event": "GaiaDR4-ULENS-0059",
+      "sourceid": "5842035376687579904",
+      "product": "epoch_astrometry",
+      "status": "available",
+      "file": "data/events/GaiaDR4-ULENS-0059/raw/epoch_astrometry.xml",
+      "rows": 105,
+      "sha256": "63ee4ad44f34637f7d6ecaec57e9e747ddc5cfaae1edec0e50f5b6fead379202",
+      "original_filename": "EPOCH_ASTROMETRY-Gaia DR4_RC3 5842035376687579904.xml"
+    },
+    {
+      "event": "GaiaDR4-ULENS-0059",
+      "sourceid": "5842035376687579904",
+      "product": "epoch_bp_rp",
+      "status": "available",
+      "file": "data/events/GaiaDR4-ULENS-0059/raw/epoch_bp_rp.xml",
+      "rows": 98,
+      "sha256": "b4321e311c99b4b8124521e57cc4f634b79614c3a547094a73d07cd9007e075f",
+      "original_filename": "EPOCH_SPECTRUM_XP-Gaia DR4_RC3 5842035376687579904.xml"
+    },
+    {
+      "event": "GaiaDR4-ULENS-0059",
+      "sourceid": "5842035376687579904",
+      "product": "mean_bp_rp",
+      "status": "available",
+      "file": "data/events/GaiaDR4-ULENS-0059/raw/mean_bp_rp.xml",
+      "rows": 1,
+      "sha256": "73b9f503c371606886a0f6be0a360a25f70686f2145f14db001cfd572b01e9d7",
+      "original_filename": "MEAN_SPECTRUM_XP-Gaia DR4_RC3 5842035376687579904.xml"
+    },
+    {
+      "event": "GaiaDR4-ULENS-0059",
+      "sourceid": "5842035376687579904",
+      "product": "epoch_photometry_ccd",
+      "status": "available",
+      "file": "data/events/GaiaDR4-ULENS-0059/raw/epoch_photometry_ccd.xml",
+      "rows": 98,
+      "sha256": "0a2c1690ef8167b9ee371c6ab0dcfe0157ba9113122bcab24d7712fcb50c8dcd",
+      "original_filename": "EPOCH_PHOTOMETRY_CCD-Gaia DR4_RC3 5842035376687579904.xml"
+    },
+    {
+      "event": "GaiaDR4-ULENS-0059",
+      "sourceid": "5842035376687579904",
+      "product": "epoch_images",
+      "status": "available",
+      "file": "data/events/GaiaDR4-ULENS-0059/raw/epoch_images.xml",
+      "rows": 105,
+      "sha256": "855f26e50eaf8cdbbb5a6f218cc37142da38e8265f59f8e9150d6a6e0e6361d7",
+      "original_filename": "EPOCH_IMAGE-Gaia DR4_RC3 5842035376687579904.xml"
+    }
+  ],
+  "selection": {
+    "photometry_rows": 98,
+    "photometry_finite_g": 98,
+    "photometry_statistical_clips": 0,
+    "g_legacy_display_limits_mag": [
+      13.725856931412816,
+      15.676044182626445
+    ],
+    "g_outside_legacy_display_window": 0,
+    "astrometry_input_transits": 105,
+    "astrometry_input_ccd_slots": 1050,
+    "astrometry_averaged_transits": 95,
+    "astrometry_kept": 94,
+    "astrometry_five_sigma_clipped": 1,
+    "astrometry_clipping_evaluable": true,
+    "fallback_applied": false,
+    "residual_median_mas": 0.008392383132175496,
+    "robust_sigma_mas": 0.1141399823237719,
+    "five_sigma_threshold_mas": 0.5706999116188595,
+    "ccd_nonpositive_error_in_averages": 0
+  },
+  "files": [
+    {
+      "file": "README.txt",
+      "bytes": 4964,
+      "sha256": "6e196c6a7ff39c166ac15ba3f2df09aa423b9a568ffb3efb0c2c1ef17bd1aefc"
+    },
+    {
+      "file": "astrometry_ccds_with_selection.csv",
+      "bytes": 525860,
+      "sha256": "90feea56bf0f455e6c0d2696c259a3c4d9a584add3b45e77309c0c238a9ac3c2"
+    },
+    {
+      "file": "astrometry_transits_with_selection.csv",
+      "bytes": 16586,
+      "sha256": "18c250363b46aba575714418fceb2ff73ff18f8175a6f81b1fef454fe967bb13"
+    },
+    {
+      "file": "catalogue_model_parameters.ecsv",
+      "bytes": 39847,
+      "sha256": "dd9ba271ff842b27be7ffc10d41d612e3c01de3bf449aac02e8553732cd31520"
+    },
+    {
+      "file": "column_metadata.csv",
+      "bytes": 15764,
+      "sha256": "b92318688cbddd8c2d9f0fec5f863334f65f4930fdd54fb87837652caaf26095"
+    },
+    {
+      "file": "diagnostic_original.png",
+      "bytes": 470880,
+      "sha256": "8cfec15816d8b127671894f26e2d22a70ce33c60960682b329d2279c38cdde0f"
+    },
+    {
+      "file": "mean_bp_rp.png",
+      "bytes": 155110,
+      "sha256": "3dbadc82fd31220ddd101d776ba63c176dbbe82ced2f5e05998fda56ede98e84"
+    },
+    {
+      "file": "parameters.csv",
+      "bytes": 8909,
+      "sha256": "8b13281b4c5a114f1afe46c5d5a2ed26278e13a56c24b38749db49e7afc1a354"
+    },
+    {
+      "file": "photometry_with_selection.csv",
+      "bytes": 54655,
+      "sha256": "bda358acbab99f6ed320d11e8762c7f83bafff53dda94ef960f3c3e3f28e66bf"
+    },
+    {
+      "file": "raw/epoch_astrometry.xml",
+      "bytes": 131316,
+      "sha256": "63ee4ad44f34637f7d6ecaec57e9e747ddc5cfaae1edec0e50f5b6fead379202"
+    },
+    {
+      "file": "raw/epoch_bp_rp.xml",
+      "bytes": 207440,
+      "sha256": "b4321e311c99b4b8124521e57cc4f634b79614c3a547094a73d07cd9007e075f"
+    },
+    {
+      "file": "raw/epoch_images.xml",
+      "bytes": 238111,
+      "sha256": "855f26e50eaf8cdbbb5a6f218cc37142da38e8265f59f8e9150d6a6e0e6361d7"
+    },
+    {
+      "file": "raw/epoch_photometry.csv",
+      "bytes": 29048,
+      "sha256": "284b6a4af4fbe5e226fca89017ac30660c25a552a0fdd896d484e4caf5d88596"
+    },
+    {
+      "file": "raw/epoch_photometry_ccd.xml",
+      "bytes": 58038,
+      "sha256": "0a2c1690ef8167b9ee371c6ab0dcfe0157ba9113122bcab24d7712fcb50c8dcd"
+    },
+    {
+      "file": "raw/mean_bp_rp.xml",
+      "bytes": 23636,
+      "sha256": "73b9f503c371606886a0f6be0a360a25f70686f2145f14db001cfd572b01e9d7"
+    },
+    {
+      "file": "selection.svg",
+      "bytes": 77115,
+      "sha256": "5c385df0810e043f54822ab86c1ada2b3c1e1469d3e3fcdfb6a096da8482aa52"
+    }
+  ]
+}

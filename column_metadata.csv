@@ -1,0 +1,289 @@
+column,unit,description
+event,,
+sourceid,,Exact decimal Gaia identifier; import as a string or signed 64-bit integer.
+other_names,,
+ra_hms,,
+dec_dms,,
+galactic_l,deg,
+galactic_b,deg,
+baseline_gmag,mag,
+data_release,,Actual cached-input release; this build uses Gaia DR4_RC3.
+has_measured_mass,,
+is_dark_lens_candidate,,
+solution_id,,Solution Identifier
+paczynski0_g0,mag,G-band magnitude baseline (level 0)
+paczynski0_g0_error,mag,Error of G-band magnitude baseline (level 0)
+paczynski0_bp0,mag,BP-band magnitude baseline (level 0)
+paczynski0_bp0_error,mag,Error of BP-band magnitude baseline (level 0)
+paczynski0_rp0,mag,RP-band magnitude baseline (level 0)
+paczynski0_rp0_error,mag,Error of RP-band magnitude baseline (level 0)
+paczynski0_u0,,Impact parameter (level 0)
+paczynski0_u0_error,,Error of the impact parameter (level 0)
+paczynski0_te,d,Event timescale (level 0)
+paczynski0_te_error,d,Error of event timescale (level 0)
+paczynski0_tmax,d,Time of maximum amplification (level 0) Time offset: JD(TCB) - 2455197.5.
+paczynski0_tmax_error,d,Error of time of maximum amplification (level 0) Time offset: JD(TCB) - 2455197.5.
+paczynski0_chi2,,Chi square of level 0 Paczynski fit
+paczynski0_chi2_dof,,Reduced chi square of level 0 Paczynski fit
+paczynski1_g0,mag,G-band magnitude baseline (level 1)
+paczynski1_g0_error,mag,Error of G-band magnitude baseline (level 1)
+paczynski1_bp0,mag,BP-band magnitude baseline (level 1)
+paczynski1_bp0_error,mag,Error of BP-band magnitude baseline (level 1)
+paczynski1_rp0,mag,RP-band magnitude baseline (level 1)
+paczynski1_rp0_error,mag,Error of RP-band magnitude baseline (level 1)
+paczynski1_u0,,Impact parameter (level 1)
+paczynski1_u0_error,,Error of the impact parameter (level 1)
+paczynski1_te,d,Event timescale (level 1)
+paczynski1_te_error,d,Error of event timescale (level 1)
+paczynski1_tmax,d,Time of maximum amplification (level 1) Time offset: JD(TCB) - 2455197.5.
+paczynski1_tmax_error,d,Error of time of maximum amplification (level 1) Time offset: JD(TCB) - 2455197.5.
+paczynski1_fs_g,,Blending factor in G-band (level 1)
+paczynski1_fs_g_error,,Error of blending factor in G-band (level 1)
+paczynski1_fs_bp,,Blending factor in BP-band (level 1)
+paczynski1_fs_bp_error,,Error of blending factor in BP-band (level 1)
+paczynski1_fs_rp,,Blending factor in RP-band (level 1)
+paczynski1_fs_rp_error,,Error of blending factor in RP-band (level 1)
+paczynski1_chi2,,Chi square of level 1 Paczynski fit
+paczynski1_chi2_dof,,Reduced chi square of level 1 Paczynski fit
+paczynski2_g0,mag,G-band magnitude baseline (level 2)
+paczynski2_g0_error,mag,Error of G-band magnitude baseline (level 2)
+paczynski2_bp0,mag,BP-band magnitude baseline (level 2)
+paczynski2_bp0_error,mag,Error of BP-band magnitude baseline (level 2)
+paczynski2_rp0,mag,RP-band magnitude baseline (level 2)
+paczynski2_rp0_error,mag,Error of RP-band magnitude baseline (level 2)
+paczynski2_u0,,Impact parameter (level 2)
+paczynski2_u0_error,,Error of the impact parameter (level 2)
+paczynski2_te,d,Event timescale (level 2)
+paczynski2_te_error,d,Error of event timescale (level 2)
+paczynski2_tmax,d,Time of maximum amplification (level 2) Time offset: JD(TCB) - 2455197.5.
+paczynski2_tmax_error,d,Error of time of maximum amplification (level 2) Time offset: JD(TCB) - 2455197.5.
+paczynski2_parallax_north,,North component of microlensing parallax (level 2)
+paczynski2_parallax_north_error,,Error of North component of microlensing parallax (level 2)
+paczynski2_parallax_east,,East component of microlensing parallax (level 2)
+paczynski2_parallax_east_error,,Error of East component of microlensing parallax (level 2)
+paczynski2_chi2,,Chi square of level 2 Paczynski fit
+paczynski2_chi2_dof,,Reduced chi square of level 2 Paczynski fit
+paczynski2_t0_parallax,d,Moment of time for which the geocentric parallax model was calculated Time offset: JD(TCB) - 2455197.5.
+paczynski3_chi2,,Chi square of level 3 Paczynski linear fit to astrometric data
+paczynski3_chi2_dof,,Reduced chi square of level 3 Paczynski linear fit to astrometric data
+paczynski3_delta_ra_source,mas,Source position offset in RA from astrometric linear model
+paczynski3_delta_ra_source_error,mas,Error of source position offset in RA from astrometric linear model
+paczynski3_delta_dec_source,mas,Source position offset in Dec from astrometric linear model
+paczynski3_delta_dec_source_error,mas,Error of source position offset in Dec from astrometric linear model
+paczynski3_varpi_source,mas,Source parallax from astrometric linear model
+paczynski3_varpi_source_error,mas,Error of source parallax from astrometric linear model
+paczynski3_pmra_source,mas / yr,Source proper motion in RA from astrometric linear model
+paczynski3_pmra_source_error,mas / yr,Error of source proper motion in RA from astrometric linear model
+paczynski3_pmdec_source,mas / yr,Source proper motion in Dec from astrometric linear model
+paczynski3_pmdec_source_error,mas / yr,Error of source proper motion in Dec from astrometric linear model
+paczynski3_einstein_radius,mas,Einstein radius from astrometric linear model
+paczynski3_einstein_radius_error,mas,Error of the Einstein radius from astrometric linear model
+paczynski3_flag_negative,,Flag indicating if the negative solution was used in astrometric linear model
+solution_id_2,,Solution Identifier
+DESIGNATION,,Unique source designation (unique across all Data Releases)
+source_id,,Exact decimal Gaia identifier; import as a string or signed 64-bit integer.
+winning_source_id_astro,,Identifier of the source that provided the astrometry
+winning_source_id_phot,,Identifier of the source that provided the G-band photometry
+random_index,,Random index for use when selecting subsets
+astrometry_origin,,Flag indicating which module provided the astrometry for this source
+unreliable_astrometry,,Unreliable AGIS astrometry
+unreliable_g_photometry,,Unreliable G-band mean flux
+ref_epoch,yr,Reference epoch
+ra,deg,Right ascension
+ra_error,mas,Standard error of right ascension
+dec,deg,Declination
+dec_error,mas,Standard error of declination
+parallax,mas,Parallax
+parallax_error,mas,Standard error of parallax
+parallax_over_error,,Parallax divided by its standard error
+pm,mas / yr,Total proper motion
+pmra,mas / yr,Proper motion in right ascension direction
+pmra_error,mas / yr,Standard error of proper motion in right ascension direction
+pmdec,mas / yr,Proper motion in declination direction
+pmdec_error,mas / yr,Standard error of proper motion in declination direction
+pseudocolour,1 / um,Astrometrically estimated pseudocolour of the source
+pseudocolour_error,1 / um,Standard error of the pseudocolour of the source
+astrometric_params,,Bitwise code describing which astrometric parameters are provided
+tentative_parallax_bias,mas,Parallax bias correction
+blended,,Source update flag indicating use of blended transits
+ra_dec_corr,,Correlation between right ascension and declination
+ra_parallax_corr,,Correlation between right ascension and parallax
+ra_pmra_corr,,Correlation between RA and proper motion in RA
+ra_pmdec_corr,,Correlation between right ascension and proper motion in declination
+dec_parallax_corr,,Correlation between declination and parallax
+dec_pmra_corr,,Correlation between declination and proper motion in right ascension
+dec_pmdec_corr,,Correlation between declination and proper motion in declination
+parallax_pmra_corr,,Correlation between parallax and proper motion in right ascension
+parallax_pmdec_corr,,Correlation between parallax and proper motion in declination
+pmra_pmdec_corr,,Correlation between proper motion in RA and proper motion in Dec
+ra_pseudocolour_corr,,Correlation between right ascension and pseudocolour
+dec_pseudocolour_corr,,Correlation between declination and pseudocolour
+parallax_pseudocolour_corr,,Correlation between parallax and pseudocolour
+pmra_pseudocolour_corr,,Correlation between proper motion in right asension and pseudocolour
+pmdec_pseudocolour_corr,,Correlation between proper motion in declination and pseudocolour
+astrometric_n_obs_al,,Total number of observations in the along-scan (AL) direction
+astrometric_n_obs_ac,,Total number of observations in the across-scan (AC) direction
+astrometric_n_good_obs_al,,Number of good observations in the along-scan (AL) direction
+astrometric_gof_al,,Goodness of fit statistic of model wrt along-scan observations
+astrometric_chi2_al,,AL chi-square value
+astrometric_excess_noise,mas,Rescaled Excess noise of the source
+astrometric_primary_flag,,Primary or secondary
+rv_used_in_astrometry,km / s,Assumed radial velocity used in the astrometric solution
+nu_eff_used_in_astrometry,1 / um,Effective wavenumber of the source used in the astrometric solution
+astrometric_matched_transits,,Matched FOV transits used in the AGIS solution
+visibility_periods_used,,Number of visibility periods used in Astrometric solution
+astrometric_sigma5d_max,mas,The longest semi-major axis of the 5-d error ellipsoid
+ipd_gof_harmonic_amplitude,,Amplitude of the IPD GoF versus position angle of scan
+ipd_gof_harmonic_phase,deg,Phase of the IPD GoF versus position angle of scan
+ipd_frac_multi_peak,,Percent of successful-IPD windows with more than one peak
+ipd_frac_odd_win,,Percent of transits with truncated windows or multiple gate
+ipd_frac_high_gof,,Percent of successful-IPD windows with only one peak but high GoF
+ruwe,,Renormalised unit weight error
+g_photometry_origin,,Flag indicating which module provided the G photometry
+phot_g_n_obs,,Number of observations contributing to G photometry
+phot_g_mean_flux,electron / s,G-band mean flux
+phot_g_mean_flux_error,electron / s,Error on G-band mean flux
+phot_g_mean_flux_over_error,,G-band mean flux divided by its error
+phot_g_mean_mag,mag,G-band mean magnitude
+colour_origin,,Flag indicating which module provided the XP photometry
+phot_bp_n_obs,,Number of observations contributing to BP photometry
+phot_bp_mean_flux,electron / s,Integrated BP mean flux
+phot_bp_mean_flux_error,electron / s,Error on the integrated BP mean flux
+phot_bp_mean_flux_over_error,,Integrated BP mean flux divided by its error
+phot_bp_mean_mag,mag,Integrated BP mean magnitude
+phot_rp_n_obs,,Number of observations contributing to RP photometry
+phot_rp_mean_flux,electron / s,Integrated RP mean flux
+phot_rp_mean_flux_error,electron / s,Error on the integrated RP mean flux
+phot_rp_mean_flux_over_error,,Integrated RP mean flux divided by its error
+phot_rp_mean_mag,mag,Integrated RP mean magnitude
+phot_proc_flag,,Source-level processing information for photometry
+bp_rp,mag,BP - RP colour
+radial_velocity_origin,,Flag indicating which module provided the radial velocity
+radial_velocity,km / s,Radial velocity
+radial_velocity_error,km / s,Radial velocity error
+rv_nb_transits,,Number of transits used to compute the radial velocity
+rv_expected_sig_to_noise,,Expected signal to noise in the spectrum used for radial velocity
+rv_renormalised_gof,,Radial velocity renormalised goodness of fit
+rv_invalid_reason,,The reason why the radial velocity is set as invalid
+rv_single_outlier_probability,,Probability for radial velocity to be an outlier
+has_systemic_rv,,Indicates whether the source has a systemic radial velocity
+vbroad_origin,,Flag indicating which module provided the vbroad for this source
+vbroad,km / s,Spectral line broadening parameter
+vbroad_error,km / s,Uncertainty on the spectral line broadening
+vbroad_nb_transits,,Number of transits used to compute vbroad
+vbroad_invalid_reason,,The reason why vbroad is set as invalid
+grvs_mag,mag,Integrated Grvs magnitude
+grvs_mag_error,mag,Grvs magnitude uncertainty
+grvs_mag_nb_transits,,Number of transits used to compute Grvs
+grvs_mag_invalid_reason,,The reason why Grvs magnitude is set as invalid
+rvs_spec_sig_to_noise,,Signal to noise ratio in the mean RVS spectrum
+rv_assumed_sb2,,the star is assumed to be an SB2
+fraction_double_lined,,Ratio of occurrences of multiple components in radial velocity
+fraction_emission_lines,,ratio of occurrences of emission lines
+external_apparent_grvs,mag,Apparent Grvs obtained from non-RVS data
+external_apparent_grvs_origin,,Origin of external apparent Grvs
+phot_variable_flag,,Photometric variability flag
+phot_variable_score,,Photometric variability score between 0 and 1
+phot_variable_best_class,,Photometric best variability class
+classprob_dsc_combmod_quasar,,Probability from DSC-Combmod of being a quasar
+classprob_dsc_combmod_galaxy,,Probability from DSC-Combmod of being a galaxy
+classprob_dsc_combmod_star,,Probability from DSC-Combmod of being a single star
+distance_gspphot,pc,Distance from GSP-Phot Aeneas best library using BP/RP spectra
+ap_origin,,"Origin of effective temperature, surface gravity, and metallicity"
+teff,K,Stellar effective temperature
+logg,log(cm.s**-2),Stellar surface gravity
+mh,dex,Stellar metallicity
+extinction_origin,,Origin of extinction in G band and reddening
+ag,mag,Extinction in G band
+ebpminrp,mag,Reddening in BP minus RP colour
+l,deg,Galactic longitude
+b,deg,Galactic latitude
+ecl_lon,deg,Ecliptic longitude
+ecl_lat,deg,Ecliptic latitude
+healpix_id,,Level 12 HEALPix identification string
+healpix29,,Level 29 HEALPix index for HATS
+theta_E_mas,mas,
+theta_E_mas_error,mas,
+theta_E_snr,,
+microlensing_pi_E,,
+microlensing_pi_E_error,,
+microlensing_pi_E_snr,,
+paczynski2_te_days,d,
+baseline_g0,,
+source_varpi_microlensing_mas,mas,
+source_varpi_microlensing_mas_error,mas,
+lens_source_relative_varpi_mas,mas,
+lens_source_relative_varpi_mas_error,mas,
+lens_varpi_mas,mas,
+lens_varpi_mas_error,mas,
+lens_distance_kpc,kpc,
+lens_distance_kpc_error,kpc,
+pi_E_east,,
+pi_E_east_error,,
+pi_E_north,,
+pi_E_north_error,,
+lens_varpi_positive_draw_fraction,,
+lens_distance_kpc_p16,kpc,
+lens_distance_kpc_median,kpc,
+lens_distance_kpc_p84,kpc,
+lens_distance_kpc_error_minus,kpc,
+lens_distance_kpc_error_plus,kpc,
+lens_distance_fractional_error,,
+pi_E_p16,,
+pi_E_median,,
+pi_E_p84,,
+pi_E_error_minus,,
+pi_E_error_plus,,
+lens_mass_msun_p16,solMass,
+lens_mass_msun_median,solMass,
+lens_mass_msun_p84,solMass,
+lens_mass_msun_error_minus,solMass,
+lens_mass_msun_error_plus,solMass,
+lens_mass_fractional_error_average,,
+lens_mass_fractional_error_max,,
+lens_mass_well_constrained,,
+calculation_status,,
+velocity_status,,
+lens_distance_reliable,,
+mass_fractional_error,,
+paczynski2_te_error_days,d,
+pi_E,,
+source_pmra_masyr,mas / yr,
+source_pmra_error_masyr,mas / yr,
+source_pmdec_masyr,mas / yr,
+source_pmdec_error_masyr,mas / yr,
+relative_pm_masyr,mas / yr,
+relative_pm_error_masyr,mas / yr,
+relative_pmra_masyr,mas / yr,
+relative_pmra_error_masyr,mas / yr,
+relative_pmdec_masyr,mas / yr,
+relative_pmdec_error_masyr,mas / yr,
+relative_pm_pa_deg_east_of_north,deg,
+lens_pmra_masyr,mas / yr,
+lens_pmra_error_masyr,mas / yr,
+lens_pmdec_masyr,mas / yr,
+lens_pmdec_error_masyr,mas / yr,
+lens_pm_masyr,mas / yr,
+lens_pm_error_masyr,mas / yr,
+lens_pm_pa_deg_east_of_north,deg,
+source_distance_kpc_p16,kpc,
+source_distance_kpc_median,kpc,
+source_distance_kpc_p84,kpc,
+source_distance_kpc_error_minus,kpc,
+source_distance_kpc_error_plus,kpc,
+source_distance_fractional_error,,
+source_varpi_positive_draw_fraction,,
+lens_v_east_helio_kms,km / s,
+lens_v_east_helio_error_kms,km / s,
+lens_v_north_helio_kms,km / s,
+lens_v_north_helio_error_kms,km / s,
+lens_v_transverse_helio_kms,km / s,
+lens_v_transverse_helio_error_kms,km / s,
+lens_v_transverse_helio_error_minus_kms,km / s,
+lens_v_transverse_helio_error_plus_kms,km / s,
+uncertainty_note,,
+classification,,
+Unofficial lens name,,
+name_root,,
+mythology_origin,,
+name_description,,

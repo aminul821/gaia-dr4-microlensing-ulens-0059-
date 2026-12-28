@@ -1,0 +1,1114 @@
+# %ECSV 1.0
+# ---
+# datatype:
+# - name: solution_id
+#   datatype: int64
+#   description: Solution Identifier
+#   meta: !!omap
+#   - {ucd: meta.version}
+# - name: SOURCE_ID
+#   datatype: int64
+#   description: Unique source identifier
+#   meta: !!omap
+#   - {ucd: meta.id;meta.main}
+# - name: paczynski0_g0
+#   unit: mag
+#   datatype: float32
+#   description: G-band magnitude baseline (level 0)
+#   meta: !!omap
+#   - {ucd: phot.mag;em.opt}
+# - name: paczynski0_g0_error
+#   unit: mag
+#   datatype: float32
+#   description: Error of G-band magnitude baseline (level 0)
+#   meta: !!omap
+#   - {ucd: stat.error;phot.mag;em.opt}
+# - name: paczynski0_bp0
+#   unit: mag
+#   datatype: float32
+#   description: BP-band magnitude baseline (level 0)
+#   meta: !!omap
+#   - {ucd: phot.mag;em.opt.B}
+# - name: paczynski0_bp0_error
+#   unit: mag
+#   datatype: float32
+#   description: Error of BP-band magnitude baseline (level 0)
+#   meta: !!omap
+#   - {ucd: stat.error;phot.mag;em.opt.B}
+# - name: paczynski0_rp0
+#   unit: mag
+#   datatype: float32
+#   description: RP-band magnitude baseline (level 0)
+#   meta: !!omap
+#   - {ucd: phot.mag;em.opt.R}
+# - name: paczynski0_rp0_error
+#   unit: mag
+#   datatype: float32
+#   description: Error of RP-band magnitude baseline (level 0)
+#   meta: !!omap
+#   - {ucd: stat.error;phot.mag;em.opt.R}
+# - name: paczynski0_u0
+#   datatype: float64
+#   description: Impact parameter (level 0)
+#   meta: !!omap
+#   - {ucd: stat.param}
+# - name: paczynski0_u0_error
+#   datatype: float64
+#   description: Error of the impact parameter (level 0)
+#   meta: !!omap
+#   - {ucd: stat.error}
+# - name: paczynski0_te
+#   unit: d
+#   datatype: float32
+#   description: Event timescale (level 0)
+#   meta: !!omap
+#   - {ucd: time.epoch}
+# - name: paczynski0_te_error
+#   unit: d
+#   datatype: float32
+#   description: Error of event timescale (level 0)
+#   meta: !!omap
+#   - {ucd: stat.error;time.epoch}
+# - name: paczynski0_tmax
+#   unit: d
+#   datatype: float64
+#   description: Time of maximum amplification (level 0)
+#   meta: !!omap
+#   - {ucd: time;stat.max}
+# - name: paczynski0_tmax_error
+#   unit: d
+#   datatype: float64
+#   description: Error of time of maximum amplification (level 0)
+#   meta: !!omap
+#   - {ucd: stat.error}
+# - name: paczynski0_chi2
+#   datatype: float32
+#   description: Chi square of level 0 Paczynski fit
+#   meta: !!omap
+#   - {ucd: stat.fit.chi2}
+# - name: paczynski0_chi2_dof
+#   datatype: float32
+#   description: Reduced chi square of level 0 Paczynski fit
+#   meta: !!omap
+#   - {ucd: stat.fit.chi2}
+# - name: paczynski1_g0
+#   unit: mag
+#   datatype: float32
+#   description: G-band magnitude baseline (level 1)
+#   meta: !!omap
+#   - {ucd: phot.mag;em.opt}
+# - name: paczynski1_g0_error
+#   unit: mag
+#   datatype: float32
+#   description: Error of G-band magnitude baseline (level 1)
+#   meta: !!omap
+#   - {ucd: stat.error;phot.mag;em.opt}
+# - name: paczynski1_bp0
+#   unit: mag
+#   datatype: float32
+#   description: BP-band magnitude baseline (level 1)
+#   meta: !!omap
+#   - {ucd: phot.mag;em.opt.B}
+# - name: paczynski1_bp0_error
+#   unit: mag
+#   datatype: float32
+#   description: Error of BP-band magnitude baseline (level 1)
+#   meta: !!omap
+#   - {ucd: stat.error;phot.mag;em.opt.B}
+# - name: paczynski1_rp0
+#   unit: mag
+#   datatype: float32
+#   description: RP-band magnitude baseline (level 1)
+#   meta: !!omap
+#   - {ucd: phot.mag;em.opt.R}
+# - name: paczynski1_rp0_error
+#   unit: mag
+#   datatype: float32
+#   description: Error of RP-band magnitude baseline (level 1)
+#   meta: !!omap
+#   - {ucd: stat.error;phot.mag;em.opt.R}
+# - name: paczynski1_u0
+#   datatype: float64
+#   description: Impact parameter (level 1)
+#   meta: !!omap
+#   - {ucd: stat.param}
+# - name: paczynski1_u0_error
+#   datatype: float64
+#   description: Error of the impact parameter (level 1)
+#   meta: !!omap
+#   - {ucd: stat.error}
+# - name: paczynski1_te
+#   unit: d
+#   datatype: float32
+#   description: Event timescale (level 1)
+#   meta: !!omap
+#   - {ucd: time.epoch}
+# - name: paczynski1_te_error
+#   unit: d
+#   datatype: float32
+#   description: Error of event timescale (level 1)
+#   meta: !!omap
+#   - {ucd: stat.error;time.epoch}
+# - name: paczynski1_tmax
+#   unit: d
+#   datatype: float64
+#   description: Time of maximum amplification (level 1)
+#   meta: !!omap
+#   - {ucd: time;stat.max}
+# - name: paczynski1_tmax_error
+#   unit: d
+#   datatype: float64
+#   description: Error of time of maximum amplification (level 1)
+#   meta: !!omap
+#   - {ucd: stat.error;time}
+# - name: paczynski1_fs_g
+#   datatype: float32
+#   description: Blending factor in G-band (level 1)
+#   meta: !!omap
+#   - {ucd: stat.param}
+# - name: paczynski1_fs_g_error
+#   datatype: float32
+#   description: Error of blending factor in G-band (level 1)
+#   meta: !!omap
+#   - {ucd: stat.error}
+# - name: paczynski1_fs_bp
+#   datatype: float32
+#   description: Blending factor in BP-band (level 1)
+#   meta: !!omap
+#   - {ucd: stat.param}
+# - name: paczynski1_fs_bp_error
+#   datatype: float32
+#   description: Error of blending factor in BP-band (level 1)
+#   meta: !!omap
+#   - {ucd: stat.error}
+# - name: paczynski1_fs_rp
+#   datatype: float32
+#   description: Blending factor in RP-band (level 1)
+#   meta: !!omap
+#   - {ucd: stat.param}
+# - name: paczynski1_fs_rp_error
+#   datatype: float32
+#   description: Error of blending factor in RP-band (level 1)
+#   meta: !!omap
+#   - {ucd: stat.error}
+# - name: paczynski1_chi2
+#   datatype: float32
+#   description: Chi square of level 1 Paczynski fit
+#   meta: !!omap
+#   - {ucd: stat.fit.chi2}
+# - name: paczynski1_chi2_dof
+#   datatype: float32
+#   description: Reduced chi square of level 1 Paczynski fit
+#   meta: !!omap
+#   - {ucd: stat.fit.chi2}
+# - name: paczynski2_g0
+#   unit: mag
+#   datatype: float32
+#   description: G-band magnitude baseline (level 2)
+#   meta: !!omap
+#   - {ucd: phot.mag;stat.median}
+# - name: paczynski2_g0_error
+#   unit: mag
+#   datatype: float32
+#   description: Error of G-band magnitude baseline (level 2)
+#   meta: !!omap
+#   - {ucd: stat.error;phot.mag;em.opt}
+# - name: paczynski2_bp0
+#   unit: mag
+#   datatype: float32
+#   description: BP-band magnitude baseline (level 2)
+#   meta: !!omap
+#   - {ucd: phot.mag;stat.median}
+# - name: paczynski2_bp0_error
+#   unit: mag
+#   datatype: float32
+#   description: Error of BP-band magnitude baseline (level 2)
+#   meta: !!omap
+#   - {ucd: stat.error;phot.mag;em.opt}
+# - name: paczynski2_rp0
+#   unit: mag
+#   datatype: float32
+#   description: RP-band magnitude baseline (level 2)
+#   meta: !!omap
+#   - {ucd: phot.mag;stat.median}
+# - name: paczynski2_rp0_error
+#   unit: mag
+#   datatype: float32
+#   description: Error of RP-band magnitude baseline (level 2)
+#   meta: !!omap
+#   - {ucd: stat.error;phot.mag;em.opt}
+# - name: paczynski2_u0
+#   datatype: float64
+#   description: Impact parameter (level 2)
+#   meta: !!omap
+#   - {ucd: stat.param}
+# - name: paczynski2_u0_error
+#   datatype: float64
+#   description: Error of the impact parameter (level 2)
+#   meta: !!omap
+#   - {ucd: stat.error;stat.param}
+# - name: paczynski2_te
+#   unit: d
+#   datatype: float32
+#   description: Event timescale (level 2)
+#   meta: !!omap
+#   - {ucd: time.epoch}
+# - name: paczynski2_te_error
+#   unit: d
+#   datatype: float32
+#   description: Error of event timescale (level 2)
+#   meta: !!omap
+#   - {ucd: stat.error;time.epoch}
+# - name: paczynski2_tmax
+#   unit: d
+#   datatype: float64
+#   description: Time of maximum amplification (level 2)
+#   meta: !!omap
+#   - {ucd: time}
+# - name: paczynski2_tmax_error
+#   unit: d
+#   datatype: float64
+#   description: Error of time of maximum amplification (level 2)
+#   meta: !!omap
+#   - {ucd: stat.error;time}
+# - name: paczynski2_parallax_north
+#   datatype: float32
+#   description: North component of microlensing parallax (level 2)
+#   meta: !!omap
+#   - {ucd: stat.param}
+# - name: paczynski2_parallax_north_error
+#   datatype: float32
+#   description: Error of North component of microlensing parallax (level 2)
+#   meta: !!omap
+#   - {ucd: stat.error}
+# - name: paczynski2_parallax_east
+#   datatype: float32
+#   description: East component of microlensing parallax (level 2)
+#   meta: !!omap
+#   - {ucd: stat.param}
+# - name: paczynski2_parallax_east_error
+#   datatype: float32
+#   description: Error of East component of microlensing parallax (level 2)
+#   meta: !!omap
+#   - {ucd: stat.error}
+# - name: paczynski2_chi2
+#   datatype: float32
+#   description: Chi square of level 2 Paczynski fit
+#   meta: !!omap
+#   - {ucd: phot.flux;stat.param}
+# - name: paczynski2_chi2_dof
+#   datatype: float32
+#   description: Reduced chi square of level 2 Paczynski fit
+#   meta: !!omap
+#   - {ucd: stat.error;phot.flux;stat.param}
+# - name: paczynski2_t0_parallax
+#   unit: d
+#   datatype: float64
+#   description: Moment of time for which the geocentric parallax model was calculated
+#   meta: !!omap
+#   - {ucd: stat.param;time.epoch}
+# - name: paczynski3_chi2
+#   datatype: float32
+#   description: Chi square of level 3 Paczynski linear fit to astrometric data
+#   meta: !!omap
+#   - {ucd: stat.fit.chi2}
+# - name: paczynski3_chi2_dof
+#   datatype: float32
+#   description: Reduced chi square of level 3 Paczynski linear fit to astrometric data
+#   meta: !!omap
+#   - {ucd: stat.fit.chi2}
+# - name: paczynski3_delta_ra_source
+#   unit: mas
+#   datatype: float32
+#   description: Source position offset in RA from astrometric linear model
+#   meta: !!omap
+#   - {ucd: pos.angDistance}
+# - name: paczynski3_delta_ra_source_error
+#   unit: mas
+#   datatype: float32
+#   description: Error of source position offset in RA from astrometric linear model
+#   meta: !!omap
+#   - {ucd: stat.error;pos.angDistance}
+# - name: paczynski3_delta_dec_source
+#   unit: mas
+#   datatype: float32
+#   description: Source position offset in Dec from astrometric linear model
+#   meta: !!omap
+#   - {ucd: pos.angDistance}
+# - name: paczynski3_delta_dec_source_error
+#   unit: mas
+#   datatype: float32
+#   description: Error of source position offset in Dec from astrometric linear model
+#   meta: !!omap
+#   - {ucd: stat.error;pos.angDistance}
+# - name: paczynski3_varpi_source
+#   unit: mas
+#   datatype: float32
+#   description: Source parallax from astrometric linear model
+#   meta: !!omap
+#   - {ucd: pos.parallax}
+# - name: paczynski3_varpi_source_error
+#   unit: mas
+#   datatype: float32
+#   description: Error of source parallax from astrometric linear model
+#   meta: !!omap
+#   - {ucd: stat.error;pos.parallax}
+# - name: paczynski3_pmra_source
+#   unit: mas / yr
+#   datatype: float32
+#   description: Source proper motion in RA from astrometric linear model
+#   meta: !!omap
+#   - {ucd: pos.pm}
+# - name: paczynski3_pmra_source_error
+#   unit: mas / yr
+#   datatype: float32
+#   description: Error of source proper motion in RA from astrometric linear model
+#   meta: !!omap
+#   - {ucd: stat.error;pos.pm}
+# - name: paczynski3_pmdec_source
+#   unit: mas / yr
+#   datatype: float32
+#   description: Source proper motion in Dec from astrometric linear model
+#   meta: !!omap
+#   - {ucd: pos.pm}
+# - name: paczynski3_pmdec_source_error
+#   unit: mas / yr
+#   datatype: float32
+#   description: Error of source proper motion in Dec from astrometric linear model
+#   meta: !!omap
+#   - {ucd: stat.error;pos.pm}
+# - name: paczynski3_einstein_radius
+#   unit: mas
+#   datatype: float32
+#   description: Einstein radius from astrometric linear model
+#   meta: !!omap
+#   - {ucd: pos.angDistance}
+# - name: paczynski3_einstein_radius_error
+#   unit: mas
+#   datatype: float32
+#   description: Error of the Einstein radius from astrometric linear model
+#   meta: !!omap
+#   - {ucd: stat.error;pos.angDistance}
+# - name: paczynski3_flag_negative
+#   datatype: bool
+#   description: Flag indicating if the negative solution was used in astrometric linear model
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: solution_id_2
+#   datatype: int64
+#   description: Solution Identifier
+#   meta: !!omap
+#   - {ucd: meta.version}
+# - name: DESIGNATION
+#   datatype: string
+#   description: Unique source designation (unique across all Data Releases)
+#   meta: !!omap
+#   - {ucd: meta.id;meta.main}
+#   - {_votable_string_dtype: char}
+#   - {_votable_arraysize: '*'}
+#   subtype: json
+# - name: source_id
+#   datatype: int64
+#   description: Unique source identifier (unique within a particular Data Release)
+#   meta: !!omap
+#   - {ucd: meta.id}
+# - name: winning_source_id_astro
+#   datatype: int64
+#   description: Identifier of the source that provided the astrometry
+#   meta: !!omap
+#   - {ucd: meta.id}
+# - name: winning_source_id_phot
+#   datatype: int64
+#   description: Identifier of the source that provided the G-band photometry
+#   meta: !!omap
+#   - {ucd: meta.id}
+# - name: random_index
+#   datatype: int64
+#   description: Random index for use when selecting subsets
+#   meta: !!omap
+#   - {ucd: meta.code}
+# - name: astrometry_origin
+#   datatype: string
+#   description: Flag indicating which module provided the astrometry for this source
+#   meta: !!omap
+#   - {ucd: meta.code}
+#   - {_votable_string_dtype: char}
+#   - {_votable_arraysize: '*'}
+#   subtype: json
+# - name: unreliable_astrometry
+#   datatype: bool
+#   description: Unreliable AGIS astrometry
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: unreliable_g_photometry
+#   datatype: bool
+#   description: Unreliable G-band mean flux
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: ref_epoch
+#   unit: yr
+#   datatype: float64
+#   description: Reference epoch
+#   meta: !!omap
+#   - {ucd: meta.ref;time.epoch}
+#   - {utype: 'stc:AstroCoords.Time.TimeInstant'}
+# - name: ra
+#   unit: deg
+#   datatype: float64
+#   description: Right ascension
+#   meta: !!omap
+#   - {ucd: pos.eq.ra;meta.main}
+#   - {utype: 'stc:AstroCoords.Position3D.Value3.C1'}
+# - name: ra_error
+#   unit: mas
+#   datatype: float32
+#   description: Standard error of right ascension
+#   meta: !!omap
+#   - {ucd: stat.error;pos.eq.ra}
+#   - {utype: 'stc:AstroCoords.Position3D.Error3.C1'}
+# - name: dec
+#   unit: deg
+#   datatype: float64
+#   description: Declination
+#   meta: !!omap
+#   - {ucd: pos.eq.dec;meta.main}
+#   - {utype: 'stc:AstroCoords.Position3D.Value3.C2'}
+# - name: dec_error
+#   unit: mas
+#   datatype: float32
+#   description: Standard error of declination
+#   meta: !!omap
+#   - {ucd: stat.error;pos.eq.dec}
+#   - {utype: 'stc:AstroCoords.Position3D.Error3.C2'}
+# - name: parallax
+#   unit: mas
+#   datatype: float64
+#   description: Parallax
+#   meta: !!omap
+#   - {ucd: pos.parallax.trig}
+# - name: parallax_error
+#   unit: mas
+#   datatype: float32
+#   description: Standard error of parallax
+#   meta: !!omap
+#   - {ucd: stat.error;pos.parallax.trig}
+# - name: parallax_over_error
+#   datatype: float32
+#   description: Parallax divided by its standard error
+#   meta: !!omap
+#   - {ucd: stat.snr;pos.parallax.trig}
+# - name: pm
+#   unit: mas / yr
+#   datatype: float32
+#   description: Total proper motion
+#   meta: !!omap
+#   - {ucd: pos.pm;pos.eq}
+# - name: pmra
+#   unit: mas / yr
+#   datatype: float64
+#   description: Proper motion in right ascension direction
+#   meta: !!omap
+#   - {ucd: pos.pm;pos.eq.ra}
+#   - {utype: 'stc:AstroCoords.Velocity3D.Value3.C1'}
+# - name: pmra_error
+#   unit: mas / yr
+#   datatype: float32
+#   description: Standard error of proper motion in right ascension direction
+#   meta: !!omap
+#   - {ucd: stat.error;pos.pm;pos.eq.ra}
+#   - {utype: 'stc:AstroCoords.Velocity3D.Error3.C1'}
+# - name: pmdec
+#   unit: mas / yr
+#   datatype: float64
+#   description: Proper motion in declination direction
+#   meta: !!omap
+#   - {ucd: pos.pm;pos.eq.dec}
+#   - {utype: 'stc:AstroCoords.Velocity3D.Value3.C2'}
+# - name: pmdec_error
+#   unit: mas / yr
+#   datatype: float32
+#   description: Standard error of proper motion in declination direction
+#   meta: !!omap
+#   - {ucd: stat.error;pos.pm;pos.eq.dec}
+#   - {utype: 'stc:AstroCoords.Velocity3D.Error3.C2'}
+# - name: pseudocolour
+#   unit: 1 / um
+#   datatype: float32
+#   description: Astrometrically estimated pseudocolour of the source
+#   meta: !!omap
+#   - {ucd: em.wavenumber}
+# - name: pseudocolour_error
+#   unit: 1 / um
+#   datatype: float32
+#   description: Standard error of the pseudocolour of the source
+#   meta: !!omap
+#   - {ucd: stat.error;em.wavenumber}
+# - name: astrometric_params
+#   datatype: int16
+#   description: Bitwise code describing which astrometric parameters are provided
+#   meta: !!omap
+#   - {ucd: meta.code.class}
+# - name: tentative_parallax_bias
+#   unit: mas
+#   datatype: float64
+#   description: Parallax bias correction
+#   meta: !!omap
+#   - {ucd: stat.error.sys;pos.parallax.trig}
+# - name: blended
+#   datatype: int16
+#   description: Source update flag indicating use of blended transits
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: ra_dec_corr
+#   datatype: float32
+#   description: Correlation between right ascension and declination
+#   meta: !!omap
+#   - {ucd: stat.correlation}
+# - name: ra_parallax_corr
+#   datatype: float32
+#   description: Correlation between right ascension and parallax
+#   meta: !!omap
+#   - {ucd: stat.correlation}
+# - name: ra_pmra_corr
+#   datatype: float32
+#   description: Correlation between RA and proper motion in RA
+#   meta: !!omap
+#   - {ucd: stat.correlation}
+# - name: ra_pmdec_corr
+#   datatype: float32
+#   description: Correlation between right ascension and proper motion in declination
+#   meta: !!omap
+#   - {ucd: stat.correlation}
+# - name: dec_parallax_corr
+#   datatype: float32
+#   description: Correlation between declination and parallax
+#   meta: !!omap
+#   - {ucd: stat.correlation}
+# - name: dec_pmra_corr
+#   datatype: float32
+#   description: Correlation between declination and proper motion in right ascension
+#   meta: !!omap
+#   - {ucd: stat.correlation}
+# - name: dec_pmdec_corr
+#   datatype: float32
+#   description: Correlation between declination and proper motion in declination
+#   meta: !!omap
+#   - {ucd: stat.correlation}
+# - name: parallax_pmra_corr
+#   datatype: float32
+#   description: Correlation between parallax and proper motion in right ascension
+#   meta: !!omap
+#   - {ucd: stat.correlation}
+# - name: parallax_pmdec_corr
+#   datatype: float32
+#   description: Correlation between parallax and proper motion in declination
+#   meta: !!omap
+#   - {ucd: stat.correlation}
+# - name: pmra_pmdec_corr
+#   datatype: float32
+#   description: Correlation between proper motion in RA and proper motion in Dec
+#   meta: !!omap
+#   - {ucd: stat.correlation}
+# - name: ra_pseudocolour_corr
+#   datatype: float32
+#   description: Correlation between right ascension and pseudocolour
+#   meta: !!omap
+#   - {ucd: stat.correlation;em.wavenumber;pos.eq.ra}
+# - name: dec_pseudocolour_corr
+#   datatype: float32
+#   description: Correlation between declination and pseudocolour
+#   meta: !!omap
+#   - {ucd: stat.correlation;em.wavenumber;pos.eq.dec}
+# - name: parallax_pseudocolour_corr
+#   datatype: float32
+#   description: Correlation between parallax and pseudocolour
+#   meta: !!omap
+#   - {ucd: stat.correlation;em.wavenumber;pos.parallax}
+# - name: pmra_pseudocolour_corr
+#   datatype: float32
+#   description: Correlation between proper motion in right asension and pseudocolour
+#   meta: !!omap
+#   - {ucd: stat.correlation;em.wavenumber;pos.pm;pos.eq.ra}
+# - name: pmdec_pseudocolour_corr
+#   datatype: float32
+#   description: Correlation between proper motion in declination and pseudocolour
+#   meta: !!omap
+#   - {ucd: stat.correlation;em.wavenumber;pos.pm;pos.eq.dec}
+# - name: astrometric_n_obs_al
+#   datatype: int16
+#   description: Total number of observations in the along-scan (AL) direction
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: astrometric_n_obs_ac
+#   datatype: int16
+#   description: Total number of observations in the across-scan (AC) direction
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: astrometric_n_good_obs_al
+#   datatype: int16
+#   description: Number of good observations in the along-scan (AL) direction
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: astrometric_gof_al
+#   datatype: float32
+#   description: Goodness of fit statistic of model wrt along-scan observations
+#   meta: !!omap
+#   - {ucd: stat.fit.goodness}
+# - name: astrometric_chi2_al
+#   datatype: float32
+#   description: AL chi-square value
+#   meta: !!omap
+#   - {ucd: stat.fit.chi2}
+# - name: astrometric_excess_noise
+#   unit: mas
+#   datatype: float32
+#   description: Rescaled Excess noise of the source
+#   meta: !!omap
+#   - {ucd: stat.value}
+# - name: astrometric_primary_flag
+#   datatype: bool
+#   description: Primary or secondary
+#   meta: !!omap
+#   - {ucd: meta.code}
+# - name: rv_used_in_astrometry
+#   unit: km / s
+#   datatype: float32
+#   description: Assumed radial velocity used in the astrometric solution
+#   meta: !!omap
+#   - {ucd: spect.dopplerVeloc.opt;em.opt.I}
+#   - {utype: 'stc:AstroCoords.Velocity3D.Value3.C3'}
+# - name: nu_eff_used_in_astrometry
+#   unit: 1 / um
+#   datatype: float32
+#   description: Effective wavenumber of the source used in the astrometric solution
+#   meta: !!omap
+#   - {ucd: em.wavenumber;em.opt}
+# - name: astrometric_matched_transits
+#   datatype: int16
+#   description: Matched FOV transits used in the AGIS solution
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: visibility_periods_used
+#   datatype: int16
+#   description: Number of visibility periods used in Astrometric solution
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: astrometric_sigma5d_max
+#   unit: mas
+#   datatype: float32
+#   description: The longest semi-major axis of the 5-d error ellipsoid
+#   meta: !!omap
+#   - {ucd: stat;pos.errorEllipse}
+# - name: ipd_gof_harmonic_amplitude
+#   datatype: float32
+#   description: Amplitude of the IPD GoF versus position angle of scan
+#   meta: !!omap
+#   - {ucd: stat.value}
+# - name: ipd_gof_harmonic_phase
+#   unit: deg
+#   datatype: float32
+#   description: Phase of the IPD GoF versus position angle of scan
+#   meta: !!omap
+#   - {ucd: pos.posAng;stat.value}
+# - name: ipd_frac_multi_peak
+#   datatype: int16
+#   description: Percent of successful-IPD windows with more than one peak
+#   meta: !!omap
+#   - {ucd: stat.value}
+# - name: ipd_frac_odd_win
+#   datatype: int16
+#   description: Percent of transits with truncated windows or multiple gate
+#   meta: !!omap
+#   - {ucd: stat.value}
+# - name: ipd_frac_high_gof
+#   datatype: int16
+#   description: Percent of successful-IPD windows with only one peak but high GoF
+#   meta: !!omap
+#   - {ucd: stat.value}
+# - name: ruwe
+#   datatype: float32
+#   description: Renormalised unit weight error
+#   meta: !!omap
+#   - {ucd: stat.error}
+# - name: g_photometry_origin
+#   datatype: string
+#   description: Flag indicating which module provided the G photometry
+#   meta: !!omap
+#   - {ucd: meta.code}
+#   - {_votable_string_dtype: char}
+#   - {_votable_arraysize: '*'}
+#   subtype: json
+# - name: phot_g_n_obs
+#   datatype: int16
+#   description: Number of observations contributing to G photometry
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: phot_g_mean_flux
+#   unit: electron / s
+#   datatype: float64
+#   description: G-band mean flux
+#   meta: !!omap
+#   - {ucd: phot.flux;em.opt}
+# - name: phot_g_mean_flux_error
+#   unit: electron / s
+#   datatype: float32
+#   description: Error on G-band mean flux
+#   meta: !!omap
+#   - {ucd: stat.error;phot.flux;em.opt}
+# - name: phot_g_mean_flux_over_error
+#   datatype: float32
+#   description: G-band mean flux divided by its error
+#   meta: !!omap
+#   - {ucd: stat.snr;phot.flux;em.opt}
+# - name: phot_g_mean_mag
+#   unit: mag
+#   datatype: float32
+#   description: G-band mean magnitude
+#   meta: !!omap
+#   - {ucd: phot.mag;em.opt}
+# - name: colour_origin
+#   datatype: string
+#   description: Flag indicating which module provided the XP photometry
+#   meta: !!omap
+#   - {ucd: meta.code}
+#   - {_votable_string_dtype: char}
+#   - {_votable_arraysize: '*'}
+#   subtype: json
+# - name: phot_bp_n_obs
+#   datatype: int16
+#   description: Number of observations contributing to BP photometry
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: phot_bp_mean_flux
+#   unit: electron / s
+#   datatype: float64
+#   description: Integrated BP mean flux
+#   meta: !!omap
+#   - {ucd: phot.flux;em.opt.B}
+# - name: phot_bp_mean_flux_error
+#   unit: electron / s
+#   datatype: float32
+#   description: Error on the integrated BP mean flux
+#   meta: !!omap
+#   - {ucd: stat.error;phot.flux;em.opt.B}
+# - name: phot_bp_mean_flux_over_error
+#   datatype: float32
+#   description: Integrated BP mean flux divided by its error
+#   meta: !!omap
+#   - {ucd: stat.snr;phot.flux;em.opt.B}
+# - name: phot_bp_mean_mag
+#   unit: mag
+#   datatype: float32
+#   description: Integrated BP mean magnitude
+#   meta: !!omap
+#   - {ucd: phot.mag;em.opt.B}
+# - name: phot_rp_n_obs
+#   datatype: int16
+#   description: Number of observations contributing to RP photometry
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: phot_rp_mean_flux
+#   unit: electron / s
+#   datatype: float64
+#   description: Integrated RP mean flux
+#   meta: !!omap
+#   - {ucd: phot.flux;em.opt.R}
+# - name: phot_rp_mean_flux_error
+#   unit: electron / s
+#   datatype: float32
+#   description: Error on the integrated RP mean flux
+#   meta: !!omap
+#   - {ucd: stat.error;phot.flux;em.opt.R}
+# - name: phot_rp_mean_flux_over_error
+#   datatype: float32
+#   description: Integrated RP mean flux divided by its error
+#   meta: !!omap
+#   - {ucd: stat.snr;phot.flux;em.opt.R}
+# - name: phot_rp_mean_mag
+#   unit: mag
+#   datatype: float32
+#   description: Integrated RP mean magnitude
+#   meta: !!omap
+#   - {ucd: phot.mag;em.opt.R}
+# - name: phot_proc_flag
+#   datatype: int16
+#   description: Source-level processing information for photometry
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: bp_rp
+#   unit: mag
+#   datatype: float32
+#   description: BP - RP colour
+#   meta: !!omap
+#   - {ucd: phot.color;em.opt.B;em.opt.R}
+# - name: radial_velocity_origin
+#   datatype: string
+#   description: Flag indicating which module provided the radial velocity
+#   meta: !!omap
+#   - {ucd: meta.code}
+#   - {_votable_string_dtype: char}
+#   - {_votable_arraysize: '*'}
+#   subtype: json
+# - name: radial_velocity
+#   unit: km / s
+#   datatype: float32
+#   description: Radial velocity
+#   meta: !!omap
+#   - {ucd: spect.dopplerVeloc.opt;em.opt.I}
+#   - {utype: 'stc:AstroCoords.Velocity3D.Value3.C3'}
+# - name: radial_velocity_error
+#   unit: km / s
+#   datatype: float32
+#   description: Radial velocity error
+#   meta: !!omap
+#   - {ucd: stat.error;spect.dopplerVeloc.opt;em.opt.I}
+#   - {utype: 'stc:AstroCoords.Velocity3D.Error3.C3'}
+# - name: rv_nb_transits
+#   datatype: int16
+#   description: Number of transits used to compute the radial velocity
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: rv_expected_sig_to_noise
+#   datatype: float32
+#   description: Expected signal to noise in the spectrum used for radial velocity
+#   meta: !!omap
+#   - {ucd: stat.snr}
+# - name: rv_renormalised_gof
+#   datatype: float32
+#   description: Radial velocity renormalised goodness of fit
+#   meta: !!omap
+#   - {ucd: stat.fit.goodness}
+# - name: rv_invalid_reason
+#   datatype: int64
+#   description: The reason why the radial velocity is set as invalid
+#   meta: !!omap
+#   - {ucd: meta.code.qual}
+# - name: rv_single_outlier_probability
+#   datatype: float32
+#   description: Probability for radial velocity to be an outlier
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: has_systemic_rv
+#   datatype: bool
+#   description: Indicates whether the source has a systemic radial velocity
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: vbroad_origin
+#   datatype: string
+#   description: Flag indicating which module provided the vbroad for this source
+#   meta: !!omap
+#   - {ucd: meta.code}
+#   - {_votable_string_dtype: char}
+#   - {_votable_arraysize: '*'}
+#   subtype: json
+# - name: vbroad
+#   unit: km / s
+#   datatype: float32
+#   description: Spectral line broadening parameter
+#   meta: !!omap
+#   - {ucd: spect.line.broad;em.opt.I}
+#   - {utype: 'stc:AstroCoords.Velocity3D.Value3.C3'}
+# - name: vbroad_error
+#   unit: km / s
+#   datatype: float32
+#   description: Uncertainty on the spectral line broadening
+#   meta: !!omap
+#   - {ucd: stat.error;spect.line.broad;em.opt.I}
+#   - {utype: 'stc:AstroCoords.Velocity3D.Error3.C3'}
+# - name: vbroad_nb_transits
+#   datatype: int16
+#   description: Number of transits used to compute vbroad
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: vbroad_invalid_reason
+#   datatype: int16
+#   description: The reason why vbroad is set as invalid
+#   meta: !!omap
+#   - {ucd: meta.code.qual}
+# - name: grvs_mag
+#   unit: mag
+#   datatype: float32
+#   description: Integrated Grvs magnitude
+#   meta: !!omap
+#   - {ucd: phot.mag;em.opt.I}
+#   - {utype: 'stc:AstroCoords.Velocity3D.Value3.C3'}
+# - name: grvs_mag_error
+#   unit: mag
+#   datatype: float32
+#   description: Grvs magnitude uncertainty
+#   meta: !!omap
+#   - {ucd: stat.error;phot.mag;em.opt.I}
+#   - {utype: 'stc:AstroCoords.Velocity3D.Error3.C3'}
+# - name: grvs_mag_nb_transits
+#   datatype: int16
+#   description: Number of transits used to compute Grvs
+#   meta: !!omap
+#   - {ucd: meta.number}
+# - name: grvs_mag_invalid_reason
+#   datatype: int16
+#   description: The reason why Grvs magnitude is set as invalid
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: rvs_spec_sig_to_noise
+#   datatype: float32
+#   description: Signal to noise ratio in the mean RVS spectrum
+#   meta: !!omap
+#   - {ucd: stat.snr}
+# - name: rv_assumed_sb2
+#   datatype: bool
+#   description: the star is assumed to be an SB2
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: fraction_double_lined
+#   datatype: float32
+#   description: Ratio of occurrences of multiple components in radial velocity
+#   meta: !!omap
+#   - {ucd: stat.value}
+# - name: fraction_emission_lines
+#   datatype: float32
+#   description: ratio of occurrences of emission lines
+#   meta: !!omap
+#   - {ucd: stat.value}
+# - name: external_apparent_grvs
+#   unit: mag
+#   datatype: float32
+#   description: Apparent Grvs obtained from non-RVS data
+#   meta: !!omap
+#   - {ucd: phot.mag;em.opt}
+# - name: external_apparent_grvs_origin
+#   datatype: int16
+#   description: Origin of external apparent Grvs
+#   meta: !!omap
+#   - {ucd: meta.code.class}
+# - name: phot_variable_flag
+#   datatype: string
+#   description: Photometric variability flag
+#   meta: !!omap
+#   - {ucd: meta.code;src.var}
+#   - {_votable_string_dtype: char}
+#   - {_votable_arraysize: '*'}
+#   subtype: json
+# - name: phot_variable_score
+#   datatype: float32
+#   description: Photometric variability score between 0 and 1
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+# - name: phot_variable_best_class
+#   datatype: string
+#   description: Photometric best variability class
+#   meta: !!omap
+#   - {ucd: meta.code.class}
+#   - {_votable_string_dtype: char}
+#   - {_votable_arraysize: '*'}
+#   subtype: json
+# - name: classprob_dsc_combmod_quasar
+#   datatype: float32
+#   description: Probability from DSC-Combmod of being a quasar
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: classprob_dsc_combmod_galaxy
+#   datatype: float32
+#   description: Probability from DSC-Combmod of being a galaxy
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: classprob_dsc_combmod_star
+#   datatype: float32
+#   description: Probability from DSC-Combmod of being a single star
+#   meta: !!omap
+#   - {ucd: stat.probability}
+# - name: distance_gspphot
+#   unit: pc
+#   datatype: float32
+#   description: Distance from GSP-Phot Aeneas best library using BP/RP spectra
+#   meta: !!omap
+#   - {ucd: pos.distance}
+# - name: ap_origin
+#   datatype: string
+#   description: Origin of effective temperature, surface gravity, and metallicity
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+#   - {_votable_string_dtype: char}
+#   - {_votable_arraysize: '*'}
+#   subtype: json
+# - name: teff
+#   unit: K
+#   datatype: float32
+#   description: Stellar effective temperature
+#   meta: !!omap
+#   - {ucd: phys.temperature.effective}
+# - name: logg
+#   unit: log(cm.s**-2)
+#   datatype: float32
+#   description: Stellar surface gravity
+#   meta: !!omap
+#   - {ucd: phys.gravity}
+# - name: mh
+#   unit: dex
+#   datatype: float32
+#   description: Stellar metallicity
+#   meta: !!omap
+#   - {ucd: phys.abund.Z}
+# - name: extinction_origin
+#   datatype: string
+#   description: Origin of extinction in G band and reddening
+#   meta: !!omap
+#   - {ucd: meta.code.status}
+#   - {_votable_string_dtype: char}
+#   - {_votable_arraysize: '*'}
+#   subtype: json
+# - name: ag
+#   unit: mag
+#   datatype: float32
+#   description: Extinction in G band
+#   meta: !!omap
+#   - {ucd: phys.absorption;em.opt}
+# - name: ebpminrp
+#   unit: mag
+#   datatype: float32
+#   description: Reddening in BP minus RP colour
+#   meta: !!omap
+#   - {ucd: phot.color.excess;em.opt}
+# - name: l
+#   unit: deg
+#   datatype: float64
+#   description: Galactic longitude
+#   meta: !!omap
+#   - {ucd: pos.galactic.lon}
+#   - {utype: 'stc:AstroCoords.Position2D.Value2.C1'}
+# - name: b
+#   unit: deg
+#   datatype: float64
+#   description: Galactic latitude
+#   meta: !!omap
+#   - {ucd: pos.galactic.lat}
+#   - {utype: 'stc:AstroCoords.Position2D.Value2.C2'}
+# - name: ecl_lon
+#   unit: deg
+#   datatype: float64
+#   description: Ecliptic longitude
+#   meta: !!omap
+#   - {ucd: pos.ecliptic.lon}
+#   - {utype: 'stc:AstroCoords.Position2D.Value2.C1'}
+# - name: ecl_lat
+#   unit: deg
+#   datatype: float64
+#   description: Ecliptic latitude
+#   meta: !!omap
+#   - {ucd: pos.ecliptic.lat}
+#   - {utype: 'stc:AstroCoords.Position2D.Value2.C2'}
+# - name: healpix_id
+#   datatype: string
+#   description: Level 12 HEALPix identification string
+#   meta: !!omap
+#   - {ucd: pos.healpix}
+#   - {_votable_string_dtype: char}
+#   - {_votable_arraysize: '*'}
+#   subtype: json
+# - name: healpix29
+#   datatype: int64
+#   description: Level 29 HEALPix index for HATS
+#   meta: !!omap
+#   - {ucd: pos.healpix}
+# schema: astropy-2.0
+solution_id SOURCE_ID paczynski0_g0 paczynski0_g0_error paczynski0_bp0 paczynski0_bp0_error paczynski0_rp0 paczynski0_rp0_error paczynski0_u0 paczynski0_u0_error paczynski0_te paczynski0_te_error paczynski0_tmax paczynski0_tmax_error paczynski0_chi2 paczynski0_chi2_dof paczynski1_g0 paczynski1_g0_error paczynski1_bp0 paczynski1_bp0_error paczynski1_rp0 paczynski1_rp0_error paczynski1_u0 paczynski1_u0_error paczynski1_te paczynski1_te_error paczynski1_tmax paczynski1_tmax_error paczynski1_fs_g paczynski1_fs_g_error paczynski1_fs_bp paczynski1_fs_bp_error paczynski1_fs_rp paczynski1_fs_rp_error paczynski1_chi2 paczynski1_chi2_dof paczynski2_g0 paczynski2_g0_error paczynski2_bp0 paczynski2_bp0_error paczynski2_rp0 paczynski2_rp0_error paczynski2_u0 paczynski2_u0_error paczynski2_te paczynski2_te_error paczynski2_tmax paczynski2_tmax_error paczynski2_parallax_north paczynski2_parallax_north_error paczynski2_parallax_east paczynski2_parallax_east_error paczynski2_chi2 paczynski2_chi2_dof paczynski2_t0_parallax paczynski3_chi2 paczynski3_chi2_dof paczynski3_delta_ra_source paczynski3_delta_ra_source_error paczynski3_delta_dec_source paczynski3_delta_dec_source_error paczynski3_varpi_source paczynski3_varpi_source_error paczynski3_pmra_source paczynski3_pmra_source_error paczynski3_pmdec_source paczynski3_pmdec_source_error paczynski3_einstein_radius paczynski3_einstein_radius_error paczynski3_flag_negative solution_id_2 DESIGNATION source_id winning_source_id_astro winning_source_id_phot random_index astrometry_origin unreliable_astrometry unreliable_g_photometry ref_epoch ra ra_error dec dec_error parallax parallax_error parallax_over_error pm pmra pmra_error pmdec pmdec_error pseudocolour pseudocolour_error astrometric_params tentative_parallax_bias blended ra_dec_corr ra_parallax_corr ra_pmra_corr ra_pmdec_corr dec_parallax_corr dec_pmra_corr dec_pmdec_corr parallax_pmra_corr parallax_pmdec_corr pmra_pmdec_corr ra_pseudocolour_corr dec_pseudocolour_corr parallax_pseudocolour_corr pmra_pseudocolour_corr pmdec_pseudocolour_corr astrometric_n_obs_al astrometric_n_obs_ac astrometric_n_good_obs_al astrometric_gof_al astrometric_chi2_al astrometric_excess_noise astrometric_primary_flag rv_used_in_astrometry nu_eff_used_in_astrometry astrometric_matched_transits visibility_periods_used astrometric_sigma5d_max ipd_gof_harmonic_amplitude ipd_gof_harmonic_phase ipd_frac_multi_peak ipd_frac_odd_win ipd_frac_high_gof ruwe g_photometry_origin phot_g_n_obs phot_g_mean_flux phot_g_mean_flux_error phot_g_mean_flux_over_error phot_g_mean_mag colour_origin phot_bp_n_obs phot_bp_mean_flux phot_bp_mean_flux_error phot_bp_mean_flux_over_error phot_bp_mean_mag phot_rp_n_obs phot_rp_mean_flux phot_rp_mean_flux_error phot_rp_mean_flux_over_error phot_rp_mean_mag phot_proc_flag bp_rp radial_velocity_origin radial_velocity radial_velocity_error rv_nb_transits rv_expected_sig_to_noise rv_renormalised_gof rv_invalid_reason rv_single_outlier_probability has_systemic_rv vbroad_origin vbroad vbroad_error vbroad_nb_transits vbroad_invalid_reason grvs_mag grvs_mag_error grvs_mag_nb_transits grvs_mag_invalid_reason rvs_spec_sig_to_noise rv_assumed_sb2 fraction_double_lined fraction_emission_lines external_apparent_grvs external_apparent_grvs_origin phot_variable_flag phot_variable_score phot_variable_best_class classprob_dsc_combmod_quasar classprob_dsc_combmod_galaxy classprob_dsc_combmod_star distance_gspphot ap_origin teff logg mh extinction_origin ag ebpminrp l b ecl_lon ecl_lat healpix_id healpix29
+375733909536726933 5842035376687579904 15.605533 0.0034825273 16.116114 0.03485808 14.910729 0.02098869 0.22132617570010898 0.05425084970774155 26.546038 0.52495825 3204.2869571154006 0.3985794108666596 8.96406 0.033323642 15.605537 0.0038880792 16.117138 0.038918108 14.9105625 0.023405826 0.1463088439950513 2.7755575615628914e-17 27.40951 0.59556794 3204.3512477586046 0.4504400890600664 0.9058592 0.03544041 0.9300046 0.29425928 0.9005154 0.21083844 8.911792 0.033502977 15.606045 0.004241679 16.120272 0.04630495 14.910213 0.024542836 0.7092284943318068 0.06319780494400765 34.625008 0.6565067 3207.7512660841458 0.49238003150821896 0.0138669275 0.0 0.5588075 1.110223e-16 8.631892 0.032329183 8401.786957115368 201.05022 2.310922 -0.12133575 0.015149694 -0.108537994 0.0152914645 0.8013469 0.017329218 -13.881676 0.010178446 -0.37427565 0.009960669 2.8850634 0.09837263 False 1636464728270176263 """Gaia DR4 5842035376687579904""" 5842035376687579904 5842035376687579904 5842035376687579904 966109208 """all_source_astrometry""" False False 2017.5 187.87148933856986 0.019714184 -72.79021870545996 0.019990837 0.7790797091823872 0.02348692 33.17079 13.950998 -13.947575167031792 0.013525874 -0.3090323464793771 0.013599919 1.485717 0.005692522 95 -0.061299472080418124 0 0.14193739 0.01078824 -0.08896549 0.006331203 0.03365671 0.0033012566 0.023652412 0.014693482 -0.09180821 0.108218424 0.052252818 -0.010129613 0.009460175 0.003543019 0.015666384 809 0 809 16.51218 1880.8999 0.267165 False 0.0 1.4771297 93 54 0.037717316 0.09040756 113.31646 0 0 2 1.4386814 """all_source_photometry""" 761 10180.589199404883 2.7517014 3699.7434 15.604283 """all_source_photometry""" 84 4854.853688238088 5.449324 890.9093 16.115898 78 8813.773770901586 10.536537 836.4962 14.911752 6 1.2041464 """all_source_rvs""" 13.885897 5.4765673 49 3.3324118 "" 0 0.01 False """""" "" "" "" 0 14.49127 0.09276157 32 0 3.583485 False "" 0.0 14.635287 4 """VARIABLE""" 0.9999603 """MICROLENSING""" 1.0099221e-13 5.216233e-13 1.0 1199.9419 """ap_xp""" 5852.7983 4.3324 0.0531 """ap_xp""" 0.8328 0.4194 301.43518113772393 -9.976476940433145 234.90831947886002 -59.34876974520432 """A020212022013""" 2921017698189830465

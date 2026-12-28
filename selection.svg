@@ -1,0 +1,498 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="760" viewBox="0 0 1400 760" role="img" aria-labelledby="title desc">
+<title id="title">GaiaDR4-ULENS-0059: photometry and astrometry with selection flags</title>
+<desc id="desc">Blue circles are retained points. Red crosses mark five-sigma clipped astrometric transits. Amber crosses mark G photometry outside the legacy figure window, without statistical clipping. Full finite data range is shown.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial,sans-serif" fill="#203247">
+<text x="75" y="30" font-size="18" font-weight="bold">GaiaDR4-ULENS-0059</text>
+<text x="75" y="54" font-size="12">Full data range · ● retained · red × astrometric clip · amber × outside legacy G window (retained)</text>
+<text x="75" y="85" font-size="15" font-weight="bold">G photometry [mag]</text>
+<rect x="75" y="100" width="560" height="245" fill="#fbfcfd" stroke="#c7d3df"/>
+<path d="M75,100.00h560" stroke="#e5ebf0"/>
+<text x="67" y="104.00" text-anchor="end" font-size="11">13.6</text>
+<path d="M75,161.25h560" stroke="#e5ebf0"/>
+<text x="67" y="165.25" text-anchor="end" font-size="11">14.2</text>
+<path d="M75,222.50h560" stroke="#e5ebf0"/>
+<text x="67" y="226.50" text-anchor="end" font-size="11">14.7</text>
+<path d="M75,283.75h560" stroke="#e5ebf0"/>
+<text x="67" y="287.75" text-anchor="end" font-size="11">15.3</text>
+<path d="M75,345.00h560" stroke="#e5ebf0"/>
+<text x="67" y="349.00" text-anchor="end" font-size="11">15.8</text>
+<path d="M122.87,100v245" stroke="#e5ebf0"/>
+<text x="122.87" y="365" text-anchor="middle" font-size="11">2015</text>
+<path d="M222.53,100v245" stroke="#e5ebf0"/>
+<text x="222.53" y="365" text-anchor="middle" font-size="11">2016</text>
+<path d="M322.19,100v245" stroke="#e5ebf0"/>
+<text x="322.19" y="365" text-anchor="middle" font-size="11">2017</text>
+<path d="M421.85,100v245" stroke="#e5ebf0"/>
+<text x="421.85" y="365" text-anchor="middle" font-size="11">2018</text>
+<path d="M521.51,100v245" stroke="#e5ebf0"/>
+<text x="521.51" y="365" text-anchor="middle" font-size="11">2019</text>
+<path d="M621.17,100v245" stroke="#e5ebf0"/>
+<text x="621.17" y="365" text-anchor="middle" font-size="11">2020</text>
+<text x="355.0" y="385" text-anchor="middle" font-size="12">Time [TCB year]</text>
+<path d="M88.38,318.11 L89.05,318.11 L89.71,318.11 L90.38,318.11 L91.05,318.11 L91.72,318.11 L92.38,318.11 L93.05,318.11 L93.72,318.11 L94.39,318.11 L95.06,318.11 L95.72,318.11 L96.39,318.11 L97.06,318.11 L97.73,318.11 L98.39,318.11 L99.06,318.11 L99.73,318.11 L100.40,318.11 L101.07,318.11 L101.73,318.11 L102.40,318.11 L103.07,318.11 L103.74,318.11 L104.40,318.11 L105.07,318.11 L105.74,318.11 L106.41,318.11 L107.08,318.11 L107.74,318.11 L108.41,318.11 L109.08,318.11 L109.75,318.11 L110.41,318.11 L111.08,318.11 L111.75,318.11 L112.42,318.11 L113.09,318.11 L113.75,318.11 L114.42,318.11 L115.09,318.11 L115.76,318.11 L116.42,318.11 L117.09,318.11 L117.76,318.11 L118.43,318.11 L119.10,318.11 L119.76,318.11 L120.43,318.11 L121.10,318.11 L121.77,318.11 L122.44,318.11 L123.10,318.11 L123.77,318.11 L124.44,318.11 L125.11,318.11 L125.77,318.11 L126.44,318.11 L127.11,318.11 L127.78,318.11 L128.45,318.11 L129.11,318.11 L129.78,318.11 L130.45,318.11 L131.12,318.11 L131.78,318.11 L132.45,318.11 L133.12,318.11 L133.79,318.11 L134.46,318.11 L135.12,318.11 L135.79,318.11 L136.46,318.11 L137.13,318.11 L137.79,318.11 L138.46,318.11 L139.13,318.11 L139.80,318.11 L140.47,318.11 L141.13,318.11 L141.80,318.11 L142.47,318.11 L143.14,318.11 L143.80,318.11 L144.47,318.11 L145.14,318.11 L145.81,318.11 L146.48,318.11 L147.14,318.11 L147.81,318.11 L148.48,318.11 L149.15,318.11 L149.81,318.11 L150.48,318.11 L151.15,318.11 L151.82,318.11 L152.49,318.11 L153.15,318.11 L153.82,318.11 L154.49,318.11 L155.16,318.11 L155.82,318.11 L156.49,318.11 L157.16,318.11 L157.83,318.11 L158.50,318.11 L159.16,318.11 L159.83,318.11 L160.50,318.11 L161.17,318.11 L161.83,318.11 L162.50,318.11 L163.17,318.11 L163.84,318.11 L164.51,318.11 L165.17,318.11 L165.84,318.11 L166.51,318.11 L167.18,318.11 L167.84,318.11 L168.51,318.11 L169.18,318.11 L169.85,318.11 L170.52,318.11 L171.18,318.11 L171.85,318.11 L172.52,318.11 L173.19,318.11 L173.85,318.11 L174.52,318.11 L175.19,318.11 L175.86,318.11 L176.53,318.11 L177.19,318.11 L177.86,318.11 L178.53,318.11 L179.20,318.11 L179.86,318.11 L180.53,318.11 L181.20,318.11 L181.87,318.11 L182.54,318.11 L183.20,318.11 L183.87,318.11 L184.54,318.11 L185.21,318.11 L185.87,318.11 L186.54,318.11 L187.21,318.11 L187.88,318.11 L188.55,318.11 L189.21,318.11 L189.88,318.11 L190.55,318.11 L191.22,318.11 L191.89,318.11 L192.55,318.11 L193.22,318.11 L193.89,318.11 L194.56,318.11 L195.22,318.11 L195.89,318.11 L196.56,318.11 L197.23,318.11 L197.90,318.11 L198.56,318.11 L199.23,318.11 L199.90,318.11 L200.57,318.11 L201.23,318.11 L201.90,318.11 L202.57,318.11 L203.24,318.11 L203.91,318.11 L204.57,318.11 L205.24,318.11 L205.91,318.11 L206.58,318.11 L207.24,318.11 L207.91,318.11 L208.58,318.11 L209.25,318.11 L209.92,318.11 L210.58,318.11 L211.25,318.11 L211.92,318.11 L212.59,318.11 L213.25,318.11 L213.92,318.11 L214.59,318.11 L215.26,318.11 L215.93,318.11 L216.59,318.11 L217.26,318.11 L217.93,318.11 L218.60,318.11 L219.26,318.11 L219.93,318.11 L220.60,318.11 L221.27,318.11 L221.94,318.11 L222.60,318.11 L223.27,318.11 L223.94,318.11 L224.60,318.11 L225.27,318.11 L225.93,318.11 L226.60,318.11 L227.26,318.11 L227.93,318.11 L228.60,318.11 L229.26,318.11 L229.93,318.11 L230.59,318.11 L231.26,318.11 L231.93,318.11 L232.59,318.11 L233.26,318.11 L233.92,318.11 L234.59,318.11 L235.26,318.11 L235.92,318.11 L236.59,318.11 L237.25,318.11 L237.92,318.11 L238.59,318.11 L239.25,318.11 L239.92,318.11 L240.58,318.11 L241.25,318.11 L241.92,318.11 L242.58,318.11 L243.25,318.11 L243.91,318.11 L244.58,318.11 L245.25,318.11 L245.91,318.11 L246.58,318.11 L247.24,318.11 L247.91,318.11 L248.58,318.11 L249.24,318.11 L249.91,318.11 L250.57,318.11 L251.24,318.11 L251.91,318.11 L252.57,318.11 L253.24,318.11 L253.90,318.11 L254.57,318.11 L255.24,318.11 L255.90,318.11 L256.57,318.11 L257.23,318.11 L257.90,318.11 L258.57,318.11 L259.23,318.11 L259.90,318.11 L260.56,318.11 L261.23,318.11 L261.90,318.11 L262.56,318.11 L263.23,318.11 L263.89,318.11 L264.56,318.11 L265.22,318.11 L265.89,318.11 L266.56,318.11 L267.22,318.11 L267.89,318.11 L268.55,318.11 L269.22,318.11 L269.89,318.11 L270.55,318.11 L271.22,318.11 L271.88,318.11 L272.55,318.11 L273.22,318.11 L273.88,318.11 L274.55,318.11 L275.21,318.11 L275.88,318.11 L276.55,318.11 L277.21,318.11 L277.88,318.11 L278.54,318.11 L279.21,318.11 L279.88,318.11 L280.54,318.11 L281.21,318.11 L281.87,318.11 L282.54,318.11 L283.21,318.11 L283.87,318.11 L284.54,318.11 L285.20,318.11 L285.87,318.11 L286.54,318.11 L287.20,318.11 L287.87,318.11 L288.53,318.11 L289.20,318.11 L289.87,318.11 L290.53,318.11 L291.20,318.11 L291.86,318.11 L292.53,318.11 L293.20,318.11 L293.86,318.11 L294.53,318.11 L295.19,318.11 L295.86,318.11 L296.53,318.11 L297.19,318.11 L297.86,318.11 L298.52,318.11 L299.19,318.11 L299.86,318.11 L300.52,318.11 L301.19,318.11 L301.85,318.11 L302.52,318.11 L303.18,318.11 L303.85,318.11 L304.52,318.11 L305.18,318.11 L305.85,318.11 L306.51,318.11 L307.18,318.11 L307.85,318.11 L308.51,318.11 L309.18,318.11 L309.84,318.11 L310.51,318.11 L311.18,318.11 L311.84,318.11 L312.51,318.11 L313.17,318.11 L313.84,318.11 L314.51,318.11 L315.17,318.11 L315.84,318.11 L316.50,318.11 L317.17,318.11 L317.84,318.11 L318.50,318.11 L319.17,318.11 L319.83,318.11 L320.50,318.11 L321.17,318.11 L321.83,318.11 L322.50,318.11 L323.17,318.11 L323.83,318.11 L324.50,318.11 L325.17,318.11 L325.84,318.11 L326.51,318.11 L327.17,318.11 L327.84,318.11 L328.51,318.11 L329.18,318.11 L329.84,318.11 L330.51,318.11 L331.18,318.11 L331.85,318.11 L332.52,318.11 L333.18,318.11 L333.85,318.11 L334.52,318.11 L335.19,318.11 L335.85,318.11 L336.52,318.11 L337.19,318.11 L337.86,318.11 L338.53,318.11 L339.19,318.11 L339.86,318.11 L340.53,318.11 L341.20,318.11 L341.86,318.11 L342.53,318.11 L343.20,318.11 L343.87,318.11 L344.54,318.11 L345.20,318.11 L345.87,318.11 L346.54,318.11 L347.21,318.11 L347.87,318.11 L348.54,318.11 L349.21,318.11 L349.88,318.11 L350.55,318.11 L351.21,318.11 L351.88,318.11 L352.55,318.11 L353.22,318.11 L353.88,318.11 L354.55,318.11 L355.22,318.11 L355.89,318.11 L356.56,318.11 L357.22,318.11 L357.89,318.11 L358.56,318.11 L359.23,318.11 L359.89,318.11 L360.56,318.11 L361.23,318.11 L361.90,318.11 L362.57,318.11 L363.23,318.11 L363.90,318.11 L364.57,318.11 L365.24,318.11 L365.90,318.11 L366.57,318.11 L367.24,318.11 L367.91,318.11 L368.58,318.11 L369.24,318.11 L369.91,318.11 L370.58,318.11 L371.25,318.11 L371.92,318.11 L372.58,318.11 L373.25,318.11 L373.92,318.11 L374.59,318.11 L375.25,318.11 L375.92,318.11 L376.59,318.11 L377.26,318.11 L377.93,318.11 L378.59,318.10 L379.26,318.10 L379.93,318.10 L380.60,318.10 L381.26,318.10 L381.93,318.10 L382.60,318.10 L383.27,318.10 L383.94,318.10 L384.60,318.10 L385.27,318.10 L385.94,318.10 L386.61,318.10 L387.27,318.10 L387.94,318.10 L388.61,318.10 L389.28,318.10 L389.95,318.10 L390.61,318.10 L391.28,318.10 L391.95,318.10 L392.62,318.10 L393.28,318.10 L393.95,318.10 L394.62,318.10 L395.29,318.10 L395.96,318.10 L396.62,318.10 L397.29,318.10 L397.96,318.10 L398.63,318.09 L399.29,318.09 L399.96,318.09 L400.63,318.09 L401.30,318.09 L401.97,318.09 L402.63,318.09 L403.30,318.09 L403.97,318.09 L404.64,318.09 L405.30,318.09 L405.97,318.09 L406.64,318.08 L407.31,318.08 L407.98,318.08 L408.64,318.08 L409.31,318.08 L409.98,318.08 L410.65,318.08 L411.31,318.08 L411.98,318.08 L412.65,318.07 L413.32,318.07 L413.99,318.07 L414.65,318.07 L415.32,318.07 L415.99,318.07 L416.66,318.07 L417.32,318.06 L417.99,318.06 L418.66,318.06 L419.33,318.06 L420.00,318.06 L420.66,318.05 L421.33,318.05 L422.00,318.05 L422.67,318.05 L423.33,318.05 L424.00,318.04 L424.67,318.04 L425.34,318.04 L426.01,318.04 L426.67,318.04 L427.34,318.03 L428.01,318.03 L428.68,318.03 L429.34,318.03 L430.01,318.02 L430.68,318.02 L431.35,318.02 L432.02,318.01 L432.68,318.01 L433.35,318.01 L434.02,318.00 L434.69,318.00 L435.35,318.00 L436.02,318.00 L436.69,317.99 L437.36,317.99 L438.03,317.98 L438.69,317.98 L439.36,317.98 L440.03,317.97 L440.70,317.97 L441.37,317.96 L442.03,317.96 L442.70,317.96 L443.37,317.95 L444.04,317.95 L444.70,317.94 L445.37,317.93 L446.04,317.93 L446.71,317.92 L447.38,317.92 L448.04,317.91 L448.71,317.90 L449.38,317.90 L450.05,317.89 L450.71,317.88 L451.38,317.87 L452.05,317.86 L452.72,317.86 L453.39,317.85 L454.05,317.84 L454.72,317.82 L455.39,317.81 L456.06,317.80 L456.72,317.79 L457.39,317.77 L458.06,317.76 L458.73,317.74 L459.40,317.72 L460.06,317.71 L460.73,317.69 L461.40,317.67 L462.07,317.64 L462.73,317.62 L463.40,317.59 L464.07,317.56 L464.74,317.53 L465.41,317.50 L466.07,317.46 L466.74,317.42 L467.41,317.38 L468.08,317.33 L468.74,317.28 L469.41,317.22 L470.08,317.16 L470.75,317.09 L471.42,317.01 L472.08,316.93 L472.75,316.84 L473.42,316.74 L474.09,316.62 L474.75,316.50 L475.42,316.35 L476.09,316.20 L476.76,316.02 L477.43,315.82 L478.09,315.59 L478.76,315.34 L479.43,315.05 L480.10,314.72 L480.76,314.34 L481.43,313.91 L482.10,313.42 L482.77,312.85 L483.44,312.20 L484.10,311.44 L484.77,310.55 L485.44,309.52 L486.11,308.32 L486.77,306.91 L487.44,305.24 L488.11,303.28 L488.78,300.95 L489.45,298.18 L490.11,294.88 L490.78,290.94 L491.45,286.21 L492.12,280.52 L492.78,273.66 L493.45,265.36 L494.12,255.30 L494.79,243.06 L495.46,228.13 L496.12,209.96 L496.79,188.03 L497.46,162.67 L498.13,137.48 L498.79,123.71 L499.46,132.57 L500.13,156.31 L500.80,182.08 L501.47,204.80 L502.13,223.75 L502.80,239.32 L503.47,252.09 L504.14,262.59 L504.80,271.24 L505.47,278.40 L506.14,284.34 L506.81,289.28 L507.48,293.41 L508.14,296.86 L508.81,299.76 L509.48,302.20 L510.15,304.27 L510.82,306.02 L511.48,307.51 L512.15,308.78 L512.82,309.87 L513.49,310.80 L514.15,311.61 L514.82,312.31 L515.49,312.91 L516.16,313.44 L516.83,313.90 L517.49,314.30 L518.16,314.66 L518.83,314.97 L519.50,315.24 L520.16,315.49 L520.83,315.71 L521.50,315.90 L522.17,316.07 L522.84,316.23 L523.50,316.37 L524.17,316.49 L524.84,316.60 L525.51,316.71 L526.17,316.80 L526.84,316.88 L527.51,316.96 L528.18,317.03 L528.85,317.09 L529.51,317.15 L530.18,317.20 L530.85,317.25 L531.52,317.30 L532.18,317.34 L532.85,317.38 L533.52,317.41 L534.19,317.45 L534.86,317.48 L535.52,317.51 L536.19,317.53 L536.86,317.56 L537.53,317.58 L538.19,317.60 L538.86,317.62 L539.53,317.64 L540.20,317.66 L540.87,317.68 L541.53,317.70 L542.20,317.71 L542.87,317.73 L543.54,317.74 L544.20,317.75 L544.87,317.76 L545.54,317.78 L546.21,317.79 L546.88,317.80 L547.54,317.81 L548.21,317.82 L548.88,317.83 L549.55,317.84 L550.21,317.85 L550.88,317.86 L551.55,317.86 L552.22,317.87 L552.89,317.88 L553.55,317.89 L554.22,317.89 L554.89,317.90 L555.56,317.91 L556.22,317.91 L556.89,317.92 L557.56,317.93 L558.23,317.93 L558.90,317.94 L559.56,317.95 L560.23,317.95 L560.90,317.96 L561.57,317.96 L562.23,317.97 L562.90,317.97 L563.57,317.98 L564.24,317.98 L564.91,317.99 L565.57,317.99 L566.24,317.99 L566.91,318.00 L567.58,318.00 L568.24,318.01 L568.91,318.01 L569.58,318.01 L570.25,318.02 L570.92,318.02 L571.58,318.02 L572.25,318.03 L572.92,318.03 L573.59,318.03 L574.26,318.04 L574.92,318.04 L575.59,318.04 L576.26,318.05 L576.93,318.05 L577.59,318.05 L578.26,318.05 L578.93,318.06 L579.60,318.06 L580.27,318.06 L580.93,318.06 L581.60,318.06 L582.27,318.07 L582.94,318.07 L583.60,318.07 L584.27,318.07 L584.94,318.07 L585.61,318.07 L586.28,318.08 L586.94,318.08 L587.61,318.08 L588.28,318.08 L588.95,318.08 L589.61,318.08 L590.28,318.08 L590.95,318.08 L591.62,318.09 L592.29,318.09 L592.95,318.09 L593.62,318.09 L594.29,318.09 L594.96,318.09 L595.62,318.09 L596.29,318.09 L596.96,318.09 L597.63,318.09 L598.30,318.09 L598.96,318.09 L599.63,318.09 L600.30,318.10 L600.97,318.10 L601.63,318.10 L602.30,318.10 L602.97,318.10 L603.64,318.10 L604.31,318.10 L604.97,318.10 L605.64,318.10 L606.31,318.10 L606.98,318.10 L607.64,318.10 L608.31,318.10 L608.98,318.10 L609.65,318.10 L610.32,318.10 L610.98,318.10 L611.65,318.10 L612.32,318.10 L612.99,318.10 L613.65,318.10 L614.32,318.10 L614.99,318.10 L615.66,318.10 L616.33,318.10 L616.99,318.10 L617.66,318.10 L618.33,318.10 L619.00,318.10 L619.66,318.10 L620.33,318.10 L621.00,318.11 L621.67,318.11" stroke="#a53783" stroke-width="1.8" fill="none"/>
+<circle cx="88.38" cy="318.09" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 0: year=2014.65394663, value=15.605817</title></circle>
+<circle cx="88.40" cy="318.16" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 1: year=2014.65414931, value=15.606444</title></circle>
+<circle cx="109.62" cy="318.21" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 2: year=2014.86713853, value=15.606931</title></circle>
+<circle cx="109.64" cy="318.17" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 3: year=2014.86734128, value=15.606556</title></circle>
+<circle cx="113.58" cy="317.98" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 4: year=2014.90687327, value=15.604814</title></circle>
+<circle cx="113.60" cy="318.42" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 5: year=2014.90707609, value=15.608841</title></circle>
+<circle cx="124.42" cy="318.55" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 6: year=2015.01563666, value=15.609997</title></circle>
+<circle cx="139.50" cy="317.99" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 7: year=2015.16693846, value=15.604937</title></circle>
+<circle cx="149.33" cy="318.07" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 8: year=2015.26552788, value=15.605691</title></circle>
+<circle cx="149.35" cy="317.99" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 9: year=2015.26573072, value=15.604895</title></circle>
+<circle cx="156.45" cy="318.07" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 10: year=2015.33697198, value=15.605678</title></circle>
+<circle cx="156.50" cy="317.92" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 11: year=2015.33745467, value=15.604339</title></circle>
+<circle cx="176.92" cy="318.08" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 12: year=2015.54239912, value=15.60572</title></circle>
+<circle cx="185.79" cy="317.99" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 13: year=2015.63140085, value=15.604939</title></circle>
+<circle cx="195.95" cy="318.05" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 14: year=2015.73336113, value=15.605505</title></circle>
+<circle cx="201.19" cy="317.96" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 15: year=2015.78589701, value=15.604628</title></circle>
+<circle cx="201.21" cy="318.00" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 16: year=2015.78609969, value=15.604997</title></circle>
+<circle cx="212.44" cy="318.34" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 17: year=2015.89875395, value=15.608141</title></circle>
+<circle cx="212.46" cy="317.88" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 18: year=2015.89895671, value=15.603945</title></circle>
+<circle cx="216.53" cy="318.12" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 19: year=2015.93985793, value=15.606077</title></circle>
+<circle cx="216.55" cy="318.20" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 20: year=2015.94006077, value=15.606804</title></circle>
+<circle cx="227.09" cy="321.29" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 21: year=2016.04576910, value=15.634802</title></circle>
+<circle cx="233.69" cy="318.09" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 22: year=2016.11201056, value=15.605884</title></circle>
+<circle cx="233.71" cy="317.88" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 23: year=2016.11221286, value=15.603934</title></circle>
+<circle cx="242.35" cy="317.81" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 24: year=2016.19891900, value=15.603276</title></circle>
+<circle cx="253.08" cy="318.06" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 25: year=2016.30659845, value=15.605548</title></circle>
+<circle cx="253.10" cy="318.07" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 26: year=2016.30680074, value=15.605664</title></circle>
+<circle cx="259.96" cy="318.40" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 27: year=2016.37560047, value=15.608659</title></circle>
+<circle cx="259.98" cy="318.57" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 28: year=2016.37580260, value=15.61019</title></circle>
+<circle cx="260.03" cy="318.23" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 29: year=2016.37628398, value=15.607067</title></circle>
+<circle cx="272.07" cy="318.23" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 30: year=2016.49714091, value=15.607096</title></circle>
+<circle cx="272.09" cy="317.69" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 31: year=2016.49734308, value=15.602254</title></circle>
+<circle cx="280.51" cy="317.42" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 32: year=2016.58181592, value=15.599818</title></circle>
+<circle cx="299.01" cy="318.63" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 33: year=2016.76746538, value=15.610686</title></circle>
+<circle cx="303.71" cy="318.13" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 34: year=2016.81460000, value=15.606201</title></circle>
+<circle cx="314.88" cy="317.90" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 35: year=2016.92666481, value=15.604089</title></circle>
+<circle cx="319.28" cy="317.96" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 36: year=2016.97086801, value=15.604695</title></circle>
+<circle cx="319.30" cy="318.06" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 37: year=2016.97107030, value=15.605551</title></circle>
+<circle cx="329.50" cy="318.74" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 38: year=2017.07341562, value=15.611708</title></circle>
+<circle cx="336.84" cy="318.07" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 39: year=2017.14703952, value=15.605619</title></circle>
+<circle cx="345.15" cy="317.99" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 40: year=2017.23037257, value=15.604949</title></circle>
+<circle cx="356.68" cy="318.17" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 41: year=2017.34608397, value=15.606573</title></circle>
+<circle cx="356.70" cy="318.08" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 42: year=2017.34628673, value=15.605744</title></circle>
+<circle cx="356.75" cy="318.12" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 43: year=2017.34676936, value=15.606122</title></circle>
+<circle cx="356.77" cy="318.11" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 44: year=2017.34697212, value=15.606034</title></circle>
+<circle cx="363.59" cy="317.79" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 45: year=2017.41547807, value=15.603154</title></circle>
+<circle cx="363.64" cy="317.97" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 46: year=2017.41596061, value=15.604791</title></circle>
+<circle cx="363.66" cy="318.11" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 47: year=2017.41616345, value=15.606051</title></circle>
+<circle cx="375.10" cy="318.11" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 48: year=2017.53098261, value=15.605979</title></circle>
+<circle cx="383.99" cy="318.43" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 49: year=2017.62018519, value=15.608877</title></circle>
+<circle cx="384.04" cy="318.29" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 50: year=2017.62066779, value=15.607673</title></circle>
+<circle cx="402.07" cy="317.91" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 51: year=2017.80154164, value=15.604224</title></circle>
+<circle cx="406.35" cy="319.75" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 52: year=2017.84449626, value=15.62086</title></circle>
+<circle cx="406.37" cy="318.40" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 53: year=2017.84469907, value=15.608626</title></circle>
+<circle cx="417.53" cy="317.68" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 54: year=2017.95666782, value=15.602135</title></circle>
+<circle cx="422.38" cy="317.94" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 55: year=2018.00530098, value=15.604485</title></circle>
+<circle cx="422.40" cy="318.19" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 56: year=2018.00550383, value=15.606731</title></circle>
+<circle cx="432.22" cy="318.24" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 57: year=2018.10403815, value=15.607215</title></circle>
+<circle cx="432.26" cy="317.74" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 58: year=2018.10452080, value=15.602657</title></circle>
+<circle cx="440.34" cy="317.56" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 59: year=2018.18551431, value=15.601033</title></circle>
+<circle cx="448.23" cy="318.17" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 60: year=2018.26475234, value=15.606598</title></circle>
+<circle cx="448.25" cy="317.38" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 61: year=2018.26495510, value=15.599403</title></circle>
+<circle cx="460.38" cy="317.71" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 62: year=2018.38662876, value=15.602417</title></circle>
+<circle cx="460.40" cy="317.65" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 63: year=2018.38683152, value=15.601892</title></circle>
+<circle cx="460.45" cy="317.23" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 64: year=2018.38731414, value=15.5981</title></circle>
+<circle cx="460.47" cy="317.42" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 65: year=2018.38751689, value=15.599823</title></circle>
+<circle cx="467.55" cy="317.46" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 66: year=2018.45855629, value=15.600113</title></circle>
+<circle cx="467.57" cy="317.23" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 67: year=2018.45875904, value=15.598099</title></circle>
+<circle cx="478.19" cy="315.42" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 68: year=2018.56535877, value=15.581712</title></circle>
+<circle cx="478.21" cy="315.36" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 69: year=2018.56556152, value=15.581147</title></circle>
+<circle cx="487.54" cy="305.39" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 70: year=2018.65913566, value=15.490914</title></circle>
+<circle cx="487.56" cy="304.93" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 71: year=2018.65933841, value=15.486745</title></circle>
+<circle cx="494.09" cy="256.06" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 72: year=2018.72487375, value=15.044503</title></circle>
+<circle cx="494.11" cy="256.07" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 73: year=2018.72507642, value=15.044641</title></circle>
+<circle cx="505.09" cy="273.90" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 74: year=2018.83521043, value=15.205939</title></circle>
+<circle cx="505.13" cy="274.61" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 75: year=2018.83569305, value=15.212355</title></circle>
+<circle cx="509.16" cy="301.01" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 76: year=2018.87611226, value=15.451243</title></circle>
+<circle cx="520.16" cy="315.69" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 77: year=2018.98643765, value=15.584145</title></circle>
+<circle cx="525.53" cy="316.78" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 78: year=2019.04034283, value=15.593953</title></circle>
+<circle cx="525.55" cy="316.65" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 79: year=2019.04054566, value=15.592767</title></circle>
+<circle cx="535.03" cy="317.95" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 80: year=2019.13567317, value=15.604549</title></circle>
+<circle cx="543.95" cy="317.82" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 81: year=2019.22515970, value=15.603415</title></circle>
+<circle cx="543.97" cy="317.78" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 82: year=2019.22536247, value=15.603067</title></circle>
+<circle cx="551.46" cy="317.78" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 83: year=2019.30050261, value=15.603026</title></circle>
+<circle cx="551.48" cy="317.55" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 84: year=2019.30070538, value=15.60095</title></circle>
+<circle cx="563.94" cy="317.88" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 85: year=2019.42580375, value=15.603944</title></circle>
+<circle cx="563.96" cy="317.79" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 86: year=2019.42600658, value=15.603168</title></circle>
+<circle cx="571.47" cy="317.89" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 87: year=2019.50135047, value=15.604015</title></circle>
+<circle cx="575.91" cy="318.35" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 88: year=2019.54582929, value=15.608203</title></circle>
+<circle cx="585.89" cy="318.07" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 89: year=2019.64603420, value=15.605674</title></circle>
+<circle cx="585.91" cy="317.89" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 90: year=2019.64623694, value=15.60406</title></circle>
+<circle cx="595.14" cy="318.00" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 91: year=2019.73886003, value=15.605064</title></circle>
+<circle cx="595.19" cy="318.02" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 92: year=2019.73934287, value=15.60525</title></circle>
+<circle cx="602.59" cy="318.24" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 93: year=2019.81361531, value=15.60724</title></circle>
+<circle cx="614.56" cy="318.24" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 94: year=2019.93368142, value=15.607197</title></circle>
+<circle cx="614.61" cy="318.68" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 95: year=2019.93416405, value=15.611198</title></circle>
+<circle cx="621.65" cy="318.26" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 96: year=2020.00479443, value=15.607371</title></circle>
+<circle cx="621.67" cy="318.25" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 97: year=2020.00499656, value=15.607301</title></circle>
+<text x="775" y="85" font-size="15" font-weight="bold">G model − data [mag]</text>
+<rect x="775" y="100" width="560" height="245" fill="#fbfcfd" stroke="#c7d3df"/>
+<path d="M775,345.00h560" stroke="#e5ebf0"/>
+<text x="767" y="349.00" text-anchor="end" font-size="11">-0.033</text>
+<path d="M775,283.75h560" stroke="#e5ebf0"/>
+<text x="767" y="287.75" text-anchor="end" font-size="11">-0.0221</text>
+<path d="M775,222.50h560" stroke="#e5ebf0"/>
+<text x="767" y="226.50" text-anchor="end" font-size="11">-0.0113</text>
+<path d="M775,161.25h560" stroke="#e5ebf0"/>
+<text x="767" y="165.25" text-anchor="end" font-size="11">-0.000426</text>
+<path d="M775,100.00h560" stroke="#e5ebf0"/>
+<text x="767" y="104.00" text-anchor="end" font-size="11">0.0104</text>
+<path d="M822.87,100v245" stroke="#e5ebf0"/>
+<text x="822.87" y="365" text-anchor="middle" font-size="11">2015</text>
+<path d="M922.53,100v245" stroke="#e5ebf0"/>
+<text x="922.53" y="365" text-anchor="middle" font-size="11">2016</text>
+<path d="M1022.19,100v245" stroke="#e5ebf0"/>
+<text x="1022.19" y="365" text-anchor="middle" font-size="11">2017</text>
+<path d="M1121.85,100v245" stroke="#e5ebf0"/>
+<text x="1121.85" y="365" text-anchor="middle" font-size="11">2018</text>
+<path d="M1221.51,100v245" stroke="#e5ebf0"/>
+<text x="1221.51" y="365" text-anchor="middle" font-size="11">2019</text>
+<path d="M1321.17,100v245" stroke="#e5ebf0"/>
+<text x="1321.17" y="365" text-anchor="middle" font-size="11">2020</text>
+<text x="1055.0" y="385" text-anchor="middle" font-size="12">Time [TCB year]</text>
+<path d="M775,158.84h560" stroke="#778c9e" stroke-dasharray="4 4"/>
+<circle cx="788.38" cy="157.56" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 0: year=2014.65394663, value=0.00022718263</title></circle>
+<circle cx="788.40" cy="161.10" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 1: year=2014.65414931, value=-0.00039981752</title></circle>
+<circle cx="809.62" cy="163.85" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 2: year=2014.86713853, value=-0.00088700081</title></circle>
+<circle cx="809.64" cy="161.73" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 3: year=2014.86734128, value=-0.00051200101</title></circle>
+<circle cx="813.58" cy="151.89" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 4: year=2014.90687327, value=0.0012299606</title></circle>
+<circle cx="813.60" cy="174.64" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 5: year=2014.90707609, value=-0.0027970396</title></circle>
+<circle cx="824.42" cy="181.17" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 6: year=2015.01563666, value=-0.0039531435</title></circle>
+<circle cx="839.50" cy="152.59" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 7: year=2015.16693846, value=0.0011067249</title></circle>
+<circle cx="849.33" cy="156.85" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 8: year=2015.26552788, value=0.0003526411</title></circle>
+<circle cx="849.35" cy="152.35" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 9: year=2015.26573072, value=0.0011486409</title></circle>
+<circle cx="856.45" cy="156.78" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 10: year=2015.33697198, value=0.00036557252</title></circle>
+<circle cx="856.50" cy="149.21" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 11: year=2015.33745467, value=0.001704572</title></circle>
+<circle cx="876.92" cy="157.02" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 12: year=2015.54239912, value=0.00032327402</title></circle>
+<circle cx="885.79" cy="152.61" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 13: year=2015.63140085, value=0.0011040689</title></circle>
+<circle cx="895.95" cy="155.80" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 14: year=2015.73336113, value=0.0005377598</title></circle>
+<circle cx="901.19" cy="150.85" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 15: year=2015.78589701, value=0.0014145692</title></circle>
+<circle cx="901.21" cy="152.94" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 16: year=2015.78609969, value=0.0010455684</title></circle>
+<circle cx="912.44" cy="170.70" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 17: year=2015.89875395, value=-0.0020988974</title></circle>
+<circle cx="912.46" cy="147.00" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 18: year=2015.89895671, value=0.0020971017</title></circle>
+<circle cx="916.53" cy="159.04" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 19: year=2015.93985793, value=-3.5078943e-05</title></circle>
+<circle cx="916.55" cy="163.15" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 20: year=2015.94006077, value=-0.00076207984</title></circle>
+<circle cx="927.09" cy="321.29" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 21: year=2016.04576910, value=-0.028760547</title></circle>
+<circle cx="933.69" cy="157.95" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 22: year=2016.11201056, value=0.00015717019</title></circle>
+<circle cx="933.71" cy="146.94" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 23: year=2016.11221286, value=0.0021071693</title></circle>
+<circle cx="942.35" cy="143.23" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 24: year=2016.19891900, value=0.002764804</title></circle>
+<circle cx="953.08" cy="156.06" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 25: year=2016.30659845, value=0.00049230377</title></circle>
+<circle cx="953.10" cy="156.72" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 26: year=2016.30680074, value=0.00037630272</title></circle>
+<circle cx="959.96" cy="173.64" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 27: year=2016.37560047, value=-0.0026190936</title></circle>
+<circle cx="959.98" cy="182.28" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 28: year=2016.37580260, value=-0.0041500949</title></circle>
+<circle cx="960.03" cy="164.64" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 29: year=2016.37628398, value=-0.001027098</title></circle>
+<circle cx="972.07" cy="164.81" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 30: year=2016.49714091, value=-0.0010570802</title></circle>
+<circle cx="972.09" cy="137.46" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 31: year=2016.49734308, value=0.0037849177</title></circle>
+<circle cx="980.51" cy="123.71" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 32: year=2016.58181592, value=0.0062198956</title></circle>
+<circle cx="999.01" cy="185.12" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 33: year=2016.76746538, value=-0.004651904</title></circle>
+<circle cx="1003.71" cy="159.79" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 34: year=2016.81460000, value=-0.00016829663</title></circle>
+<circle cx="1014.88" cy="147.89" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 35: year=2016.92666481, value=0.0019397048</title></circle>
+<circle cx="1019.28" cy="151.32" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 36: year=2016.97086801, value=0.0013319195</title></circle>
+<circle cx="1019.30" cy="156.15" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 37: year=2016.97107030, value=0.00047591118</title></circle>
+<circle cx="1029.50" cy="190.95" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 38: year=2017.07341562, value=-0.0056854595</title></circle>
+<circle cx="1036.84" cy="156.58" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 39: year=2017.14703952, value=0.00040025833</title></circle>
+<circle cx="1045.15" cy="152.82" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 40: year=2017.23037257, value=0.0010662229</title></circle>
+<circle cx="1056.68" cy="162.03" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 41: year=2017.34608397, value=-0.00056502235</title></circle>
+<circle cx="1056.70" cy="157.35" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 42: year=2017.34628673, value=0.00026396204</title></circle>
+<circle cx="1056.75" cy="159.49" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 43: year=2017.34676936, value=-0.00011407518</title></circle>
+<circle cx="1056.77" cy="158.99" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 44: year=2017.34697212, value=-2.6090842e-05</title></circle>
+<circle cx="1063.59" cy="142.76" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 45: year=2017.41547807, value=0.0028477027</title></circle>
+<circle cx="1063.64" cy="152.00" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 46: year=2017.41596061, value=0.0012106514</title></circle>
+<circle cx="1063.66" cy="159.12" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 47: year=2017.41616345, value=-4.9370237e-05</title></circle>
+<circle cx="1075.10" cy="158.81" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 48: year=2017.53098261, value=5.8024302e-06</title></circle>
+<circle cx="1083.99" cy="175.31" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 49: year=2017.62018519, value=-0.0029153787</title></circle>
+<circle cx="1084.04" cy="168.51" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 50: year=2017.62066779, value=-0.0017115406</title></circle>
+<circle cx="1102.07" cy="149.66" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 51: year=2017.80154164, value=0.0016258455</title></circle>
+<circle cx="1106.35" cy="243.90" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 52: year=2017.84449626, value=-0.015059907</title></circle>
+<circle cx="1106.37" cy="174.80" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 53: year=2017.84469907, value=-0.0028261718</title></circle>
+<circle cx="1117.53" cy="139.27" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 54: year=2017.95666782, value=0.003465881</title></circle>
+<circle cx="1122.38" cy="153.24" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 55: year=2018.00530098, value=0.0009922805</title></circle>
+<circle cx="1122.40" cy="165.93" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 56: year=2018.00550383, value=-0.0012542865</title></circle>
+<circle cx="1132.22" cy="170.53" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 57: year=2018.10403815, value=-0.0020688568</title></circle>
+<circle cx="1132.26" cy="144.79" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 58: year=2018.10452080, value=0.0024872234</title></circle>
+<circle cx="1140.34" cy="137.77" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 59: year=2018.18551431, value=0.0037303008</title></circle>
+<circle cx="1148.23" cy="172.38" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 60: year=2018.26475234, value=-0.0023965933</title></circle>
+<circle cx="1148.25" cy="131.75" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 61: year=2018.26495510, value=0.0047965706</title></circle>
+<circle cx="1160.38" cy="159.59" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 62: year=2018.38662876, value=-0.00013249746</title></circle>
+<circle cx="1160.40" cy="156.65" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 63: year=2018.38683152, value=0.00038759842</title></circle>
+<circle cx="1160.45" cy="135.31" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 64: year=2018.38731414, value=0.0041661881</title></circle>
+<circle cx="1160.47" cy="145.07" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 65: year=2018.38751689, value=0.0024377445</title></circle>
+<circle cx="1167.55" cy="163.39" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 66: year=2018.45855629, value=-0.00080465386</title></circle>
+<circle cx="1167.57" cy="152.08" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 67: year=2018.45875904, value=0.001196679</title></circle>
+<circle cx="1178.19" cy="152.05" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 68: year=2018.56535877, value=0.0012022817</title></circle>
+<circle cx="1178.21" cy="149.24" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 69: year=2018.56556152, value=0.0017002938</title></circle>
+<circle cx="1187.54" cy="179.56" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 70: year=2018.65913566, value=-0.0036686754</title></circle>
+<circle cx="1187.56" cy="158.88" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 71: year=2018.65933841, value=-6.9232726e-06</title></circle>
+<circle cx="1194.09" cy="171.15" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 72: year=2018.72487375, value=-0.0021793733</title></circle>
+<circle cx="1194.11" cy="188.95" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 73: year=2018.72507642, value=-0.0053302038</title></circle>
+<circle cx="1205.09" cy="132.59" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 74: year=2018.83521043, value=0.0046469229</title></circle>
+<circle cx="1205.13" cy="142.30" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 75: year=2018.83569305, value=0.002928732</title></circle>
+<circle cx="1209.16" cy="154.53" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 76: year=2018.87611226, value=0.00076385583</title></circle>
+<circle cx="1220.16" cy="169.41" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 77: year=2018.98643765, value=-0.0018713583</title></circle>
+<circle cx="1225.53" cy="162.28" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 78: year=2019.04034283, value=-0.00060906677</title></circle>
+<circle cx="1225.55" cy="155.43" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 79: year=2019.04054566, value=0.00060339125</title></circle>
+<circle cx="1235.03" cy="182.41" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 80: year=2019.13567317, value=-0.0041729102</title></circle>
+<circle cx="1243.95" cy="162.66" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 81: year=2019.22515970, value=-0.00067533117</title></circle>
+<circle cx="1243.97" cy="160.67" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 82: year=2019.22536247, value=-0.00032376258</title></circle>
+<circle cx="1251.46" cy="154.56" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 83: year=2019.30050261, value=0.00075834595</title></circle>
+<circle cx="1251.48" cy="142.82" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 84: year=2019.30070538, value=0.0028365808</title></circle>
+<circle cx="1263.94" cy="153.80" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 85: year=2019.42580375, value=0.00089287171</title></circle>
+<circle cx="1263.96" cy="149.41" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 86: year=2019.42600658, value=0.0016701634</title></circle>
+<circle cx="1271.47" cy="151.89" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 87: year=2019.50135047, value=0.0012315967</title></circle>
+<circle cx="1275.91" cy="174.52" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 88: year=2019.54582929, value=-0.0027759368</title></circle>
+<circle cx="1285.89" cy="158.69" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 89: year=2019.64603420, value=2.7728934e-05</title></circle>
+<circle cx="1285.91" cy="149.57" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 90: year=2019.64623694, value=0.0016421334</title></circle>
+<circle cx="1295.14" cy="154.45" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 91: year=2019.73886003, value=0.00077731015</title></circle>
+<circle cx="1295.19" cy="155.50" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 92: year=2019.73934287, value=0.00059183749</title></circle>
+<circle cx="1302.59" cy="166.38" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 93: year=2019.81361531, value=-0.0013341608</title></circle>
+<circle cx="1314.56" cy="165.82" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 94: year=2019.93368142, value=-0.0012354454</title></circle>
+<circle cx="1314.61" cy="188.42" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 95: year=2019.93416405, value=-0.0052362964</title></circle>
+<circle cx="1321.65" cy="166.70" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 96: year=2020.00479443, value=-0.0013916062</title></circle>
+<circle cx="1321.67" cy="166.31" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 97: year=2020.00499656, value=-0.0013215655</title></circle>
+<text x="75" y="415" font-size="15" font-weight="bold">5-parameter model − AL [mas]</text>
+<rect x="75" y="430" width="560" height="245" fill="#fbfcfd" stroke="#c7d3df"/>
+<path d="M75,675.00h560" stroke="#e5ebf0"/>
+<text x="67" y="679.00" text-anchor="end" font-size="11">-35.5</text>
+<path d="M75,613.75h560" stroke="#e5ebf0"/>
+<text x="67" y="617.75" text-anchor="end" font-size="11">53.5</text>
+<path d="M75,552.50h560" stroke="#e5ebf0"/>
+<text x="67" y="556.50" text-anchor="end" font-size="11">143</text>
+<path d="M75,491.25h560" stroke="#e5ebf0"/>
+<text x="67" y="495.25" text-anchor="end" font-size="11">232</text>
+<path d="M75,430.00h560" stroke="#e5ebf0"/>
+<text x="67" y="434.00" text-anchor="end" font-size="11">321</text>
+<path d="M122.87,430v245" stroke="#e5ebf0"/>
+<text x="122.87" y="695" text-anchor="middle" font-size="11">2015</text>
+<path d="M222.53,430v245" stroke="#e5ebf0"/>
+<text x="222.53" y="695" text-anchor="middle" font-size="11">2016</text>
+<path d="M322.19,430v245" stroke="#e5ebf0"/>
+<text x="322.19" y="695" text-anchor="middle" font-size="11">2017</text>
+<path d="M421.85,430v245" stroke="#e5ebf0"/>
+<text x="421.85" y="695" text-anchor="middle" font-size="11">2018</text>
+<path d="M521.51,430v245" stroke="#e5ebf0"/>
+<text x="521.51" y="695" text-anchor="middle" font-size="11">2019</text>
+<path d="M621.17,430v245" stroke="#e5ebf0"/>
+<text x="621.17" y="695" text-anchor="middle" font-size="11">2020</text>
+<text x="355.0" y="715" text-anchor="middle" font-size="12">Time [TCB year]</text>
+<path d="M75,650.59h560" stroke="#778c9e" stroke-dasharray="4 4"/>
+<circle cx="509.10" cy="649.84" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 0: year=2018.87552069, value=1.0974973</title></circle>
+<circle cx="319.37" cy="650.54" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 1: year=2016.97170199, value=0.068634336</title></circle>
+<circle cx="363.63" cy="650.52" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 2: year=2017.41587024, value=0.1029638</title></circle>
+<circle cx="494.06" cy="651.03" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 3: year=2018.72458487, value=-0.63014651</title></circle>
+<circle cx="585.78" cy="650.35" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 4: year=2019.64490844, value=0.35059506</title></circle>
+<circle cx="109.57" cy="650.32" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 5: year=2014.86655303, value=0.3893469</title></circle>
+<circle cx="494.04" cy="650.94" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 6: year=2018.72438233, value=-0.51067774</title></circle>
+<circle cx="585.80" cy="650.33" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 7: year=2019.64511110, value=0.385909</title></circle>
+<circle cx="195.84" cy="650.45" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 8: year=2015.73217969, value=0.20963375</title></circle>
+<circle cx="253.03" cy="650.66" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 9: year=2016.30605430, value=-0.09748667</title></circle>
+<circle cx="595.07" cy="650.45" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 10: year=2019.73815763, value=0.2109287</title></circle>
+<circle cx="176.82" cy="650.45" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 12: year=2015.54133927, value=0.20422204</title></circle>
+<circle cx="402.08" cy="650.60" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 13: year=2017.80168471, value=-0.012673038</title></circle>
+<circle cx="543.88" cy="650.83" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 14: year=2019.22451881, value=-0.34598618</title></circle>
+<circle cx="551.37" cy="650.68" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 15: year=2019.29960508, value=-0.12741239</title></circle>
+<circle cx="432.26" cy="650.49" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 16: year=2018.10445018, value=0.15051038</title></circle>
+<circle cx="487.51" cy="651.29" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 17: year=2018.65888882, value=-1.015047</title></circle>
+<circle cx="478.15" cy="650.47" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 18: year=2018.56496875, value=0.17768371</title></circle>
+<circle cx="460.35" cy="650.18" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 19: year=2018.38635605, value=0.59214798</title></circle>
+<circle cx="212.33" cy="650.47" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 20: year=2015.89766500, value=0.17937518</title></circle>
+<circle cx="406.36" cy="650.79" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 21: year=2017.84461069, value=-0.28384973</title></circle>
+<circle cx="478.17" cy="650.40" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 22: year=2018.56517136, value=0.27903574</title></circle>
+<circle cx="505.08" cy="650.26" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 23: year=2018.83512894, value=0.48058033</title></circle>
+<circle cx="280.49" cy="650.39" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 24: year=2016.58163944, value=0.29879632</title></circle>
+<circle cx="422.38" cy="650.77" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 26: year=2018.00530282, value=-0.25851298</title></circle>
+<circle cx="259.92" cy="650.52" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 27: year=2016.37519718, value=0.11036016</title></circle>
+<circle cx="272.06" cy="650.64" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 28: year=2016.49698948, value=-0.075942779</title></circle>
+<circle cx="595.03" cy="650.35" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 29: year=2019.73767505, value=0.34658771</title></circle>
+<circle cx="551.39" cy="650.72" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 30: year=2019.29980776, value=-0.18816653</title></circle>
+<circle cx="356.81" cy="650.58" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 31: year=2017.34741097, value=0.014256437</title></circle>
+<circle cx="621.53" cy="650.83" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 32: year=2020.00364344, value=-0.35114886</title></circle>
+<circle cx="448.21" cy="650.32" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 33: year=2018.26456471, value=0.39802456</title></circle>
+<circle cx="113.54" cy="650.64" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 34: year=2014.90646306, value=-0.075808851</title></circle>
+<circle cx="505.03" cy="650.18" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 35: year=2018.83464657, value=0.59105234</title></circle>
+<circle cx="303.74" cy="650.54" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 36: year=2016.81491127, value=0.06849923</title></circle>
+<circle cx="384.02" cy="650.66" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 37: year=2017.62044484, value=-0.095191332</title></circle>
+<circle cx="487.49" cy="651.21" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 38: year=2018.65868613, value=-0.89706486</title></circle>
+<circle cx="467.54" cy="650.80" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 39: year=2018.45843803, value=-0.30371446</title></circle>
+<circle cx="156.36" cy="650.59" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 40: year=2015.33604887, value=0.0011976384</title></circle>
+<circle cx="259.97" cy="650.60" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 42: year=2016.37567958, value=-0.016741605</title></circle>
+<circle cx="460.44" cy="650.36" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 44: year=2018.38724347, value=0.33221446</title></circle>
+<circle cx="201.07" cy="650.47" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 46: year=2015.78468144, value=0.17270317</title></circle>
+<circle cx="185.68" cy="650.57" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 47: year=2015.63028446, value=0.026858471</title></circle>
+<circle cx="563.87" cy="650.88" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 48: year=2019.42502277, value=-0.41475799</title></circle>
+<circle cx="356.72" cy="650.43" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 49: year=2017.34652352, value=0.23166606</title></circle>
+<circle cx="422.40" cy="650.80" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 50: year=2018.00550552, value=-0.30635302</title></circle>
+<circle cx="363.68" cy="650.52" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 52: year=2017.41635248, value=0.10302274</title></circle>
+<circle cx="614.43" cy="650.66" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 53: year=2019.93236548, value=-0.095175205</title></circle>
+<circle cx="432.21" cy="650.35" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 54: year=2018.10396783, value=0.34966267</title></circle>
+<circle cx="602.47" cy="650.69" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 55: year=2019.81238145, value=-0.14090183</title></circle>
+<circle cx="525.48" cy="650.42" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 56: year=2019.03983743, value=0.25069271</title></circle>
+<circle cx="124.36" cy="650.71" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 57: year=2015.01494656, value=-0.1786094</title></circle>
+<circle cx="139.42" cy="650.77" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 58: year=2015.16613744, value=-0.26289274</title></circle>
+<circle cx="336.90" cy="650.62" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 59: year=2017.14762207, value=-0.040701784</title></circle>
+<circle cx="149.26" cy="650.67" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 60: year=2015.26485792, value=-0.12063331</title></circle>
+<circle cx="440.32" cy="650.54" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 62: year=2018.18538419, value=0.077551695</title></circle>
+<circle cx="319.35" cy="650.61" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 63: year=2016.97149928, value=-0.024522123</title></circle>
+<circle cx="356.79" cy="650.57" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 64: year=2017.34720837, value=0.03574912</title></circle>
+<circle cx="460.42" cy="650.35" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 65: year=2018.38704087, value=0.3583602</title></circle>
+<circle cx="621.51" cy="650.82" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 66: year=2020.00344088, value=-0.32817905</title></circle>
+<circle cx="406.38" cy="650.84" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 67: year=2017.84481327, value=-0.36223243</title></circle>
+<circle cx="534.95" cy="651.01" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 68: year=2019.13489515, value=-0.60712176</title></circle>
+<circle cx="314.93" cy="650.68" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 69: year=2016.92720634, value=-0.13347103</title></circle>
+<circle cx="563.85" cy="650.78" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 71: year=2019.42482006, value=-0.27690875</title></circle>
+<circle cx="216.40" cy="650.38" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 72: year=2015.93853759, value=0.30835197</title></circle>
+<circle cx="109.59" cy="650.43" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 73: year=2014.86675567, value=0.24225234</title></circle>
+<circle cx="88.35" cy="650.42" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 74: year=2014.65370293, value=0.24512911</title></circle>
+<circle cx="543.86" cy="650.88" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 75: year=2019.22431620, value=-0.41770522</title></circle>
+<circle cx="242.25" cy="650.51" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 76: year=2016.19795474, value=0.11427015</title></circle>
+<circle cx="88.33" cy="650.47" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 77: year=2014.65350042, value=0.17919933</title></circle>
+<circle cx="149.24" cy="650.70" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 79: year=2015.26465526, value=-0.16017574</title></circle>
+<circle cx="448.23" cy="650.42" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 80: year=2018.26476740, value=0.25189877</title></circle>
+<circle cx="525.46" cy="650.34" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 81: year=2019.03963483, value=0.36119394</title></circle>
+<circle cx="201.09" cy="650.57" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 82: year=2015.78488397, value=0.037667805</title></circle>
+<circle cx="329.57" cy="650.57" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 83: year=2017.07405222, value=0.026312357</title></circle>
+<circle cx="233.60" cy="650.60" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 84: year=2016.11107487, value=-0.010861082</title></circle>
+<path d="M457.37,450.71l6,6m-6,0l6,-6" stroke="#bc342d" stroke-width="1.5"><title>row/point 85: year=2018.38655866, value=286.06734</title></path>
+<circle cx="520.09" cy="650.80" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 86: year=2018.98576865, value=-0.30750755</title></circle>
+<circle cx="212.31" cy="650.72" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 87: year=2015.89746231, value=-0.18817776</title></circle>
+<circle cx="614.48" cy="650.66" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 88: year=2019.93284779, value=-0.094125053</title></circle>
+<circle cx="272.04" cy="650.65" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 89: year=2016.49678691, value=-0.077969308</title></circle>
+<circle cx="253.01" cy="650.82" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 90: year=2016.30585159, value=-0.32764729</title></circle>
+<circle cx="467.52" cy="650.84" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 91: year=2018.45823536, value=-0.36571437</title></circle>
+<circle cx="156.40" cy="650.65" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 92: year=2015.33653120, value=-0.088362622</title></circle>
+<circle cx="299.03" cy="650.54" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 93: year=2016.76767856, value=0.080847897</title></circle>
+<circle cx="345.20" cy="650.45" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 94: year=2017.23089412, value=0.21167338</title></circle>
+<circle cx="375.14" cy="650.50" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 95: year=2017.53129907, value=0.13425397</title></circle>
+<circle cx="384.07" cy="650.63" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 96: year=2017.62092717, value=-0.058220218</title></circle>
+<circle cx="113.52" cy="650.58" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 97: year=2014.90626048, value=0.017694746</title></circle>
+<circle cx="363.70" cy="650.62" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 99: year=2017.41655525, value=-0.034105279</title></circle>
+<circle cx="417.53" cy="650.41" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 100: year=2017.95670451, value=0.26234819</title></circle>
+<circle cx="233.58" cy="650.63" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 101: year=2016.11087219, value=-0.057153818</title></circle>
+<circle cx="356.74" cy="650.63" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 102: year=2017.34672614, value=-0.052210893</title></circle>
+<circle cx="216.42" cy="650.57" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 103: year=2015.93874029, value=0.033798656</title></circle>
+<circle cx="259.90" cy="650.38" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 104: year=2016.37499459, value=0.31146417</title></circle>
+<text x="775" y="415" font-size="15" font-weight="bold">Microlensing model − AL [mas]</text>
+<rect x="775" y="430" width="560" height="245" fill="#fbfcfd" stroke="#c7d3df"/>
+<path d="M775,675.00h560" stroke="#e5ebf0"/>
+<text x="767" y="679.00" text-anchor="end" font-size="11">-34.6</text>
+<path d="M775,613.75h560" stroke="#e5ebf0"/>
+<text x="767" y="617.75" text-anchor="end" font-size="11">54</text>
+<path d="M775,552.50h560" stroke="#e5ebf0"/>
+<text x="767" y="556.50" text-anchor="end" font-size="11">143</text>
+<path d="M775,491.25h560" stroke="#e5ebf0"/>
+<text x="767" y="495.25" text-anchor="end" font-size="11">231</text>
+<path d="M775,430.00h560" stroke="#e5ebf0"/>
+<text x="767" y="434.00" text-anchor="end" font-size="11">320</text>
+<path d="M822.87,430v245" stroke="#e5ebf0"/>
+<text x="822.87" y="695" text-anchor="middle" font-size="11">2015</text>
+<path d="M922.53,430v245" stroke="#e5ebf0"/>
+<text x="922.53" y="695" text-anchor="middle" font-size="11">2016</text>
+<path d="M1022.19,430v245" stroke="#e5ebf0"/>
+<text x="1022.19" y="695" text-anchor="middle" font-size="11">2017</text>
+<path d="M1121.85,430v245" stroke="#e5ebf0"/>
+<text x="1121.85" y="695" text-anchor="middle" font-size="11">2018</text>
+<path d="M1221.51,430v245" stroke="#e5ebf0"/>
+<text x="1221.51" y="695" text-anchor="middle" font-size="11">2019</text>
+<path d="M1321.17,430v245" stroke="#e5ebf0"/>
+<text x="1321.17" y="695" text-anchor="middle" font-size="11">2020</text>
+<text x="1055.0" y="715" text-anchor="middle" font-size="12">Time [TCB year]</text>
+<path d="M775,651.09h560" stroke="#778c9e" stroke-dasharray="4 4"/>
+<circle cx="1209.10" cy="651.01" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 0: year=2018.87552069, value=0.10929967</title></circle>
+<circle cx="1019.37" cy="651.00" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 1: year=2016.97170199, value=0.1294673</title></circle>
+<circle cx="1063.63" cy="651.07" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 2: year=2017.41587024, value=0.023616677</title></circle>
+<circle cx="1194.06" cy="651.18" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 3: year=2018.72458487, value=-0.12825356</title></circle>
+<circle cx="1285.78" cy="651.03" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 4: year=2019.64490844, value=0.086828304</title></circle>
+<circle cx="809.57" cy="650.90" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 5: year=2014.86655303, value=0.27791321</title></circle>
+<circle cx="1194.04" cy="651.09" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 6: year=2018.72438233, value=-0.0072195745</title></circle>
+<circle cx="1285.80" cy="651.01" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 7: year=2019.64511110, value=0.12268175</title></circle>
+<circle cx="895.84" cy="651.04" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 8: year=2015.73217969, value=0.069162455</title></circle>
+<circle cx="953.03" cy="651.08" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 9: year=2016.30605430, value=0.0083923831</title></circle>
+<circle cx="1295.07" cy="651.18" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 10: year=2019.73815763, value=-0.13670107</title></circle>
+<circle cx="876.82" cy="651.06" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 12: year=2015.54133927, value=0.043660006</title></circle>
+<circle cx="1102.08" cy="650.97" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 13: year=2017.80168471, value=0.16767773</title></circle>
+<circle cx="1243.88" cy="651.02" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 14: year=2019.22451881, value=0.10426412</title></circle>
+<circle cx="1251.37" cy="651.09" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 15: year=2019.29960508, value=0.0017651759</title></circle>
+<circle cx="1132.26" cy="651.21" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 16: year=2018.10445018, value=-0.18041697</title></circle>
+<circle cx="1187.51" cy="651.16" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 17: year=2018.65888882, value=-0.10083356</title></circle>
+<circle cx="1178.15" cy="651.09" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 18: year=2018.56496875, value=-0.0069614816</title></circle>
+<circle cx="1160.35" cy="650.99" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 19: year=2018.38635605, value=0.14016597</title></circle>
+<circle cx="912.33" cy="650.97" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 20: year=2015.89766500, value=0.17738089</title></circle>
+<circle cx="1106.36" cy="651.14" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 21: year=2017.84461069, value=-0.074716076</title></circle>
+<circle cx="1178.17" cy="651.02" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 22: year=2018.56517136, value=0.095985548</title></circle>
+<circle cx="1205.08" cy="651.06" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 23: year=2018.83512894, value=0.040755036</title></circle>
+<circle cx="980.49" cy="650.94" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 24: year=2016.58163944, value=0.21652844</title></circle>
+<circle cx="1122.38" cy="651.11" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 26: year=2018.00530282, value=-0.03247762</title></circle>
+<circle cx="959.92" cy="651.04" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 27: year=2016.37519718, value=0.074934441</title></circle>
+<circle cx="972.06" cy="651.13" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 28: year=2016.49698948, value=-0.05761001</title></circle>
+<circle cx="1295.03" cy="651.09" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 29: year=2019.73767505, value=-0.0010327068</title></circle>
+<circle cx="1251.39" cy="651.13" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 30: year=2019.29980776, value=-0.06119881</title></circle>
+<circle cx="1056.81" cy="651.12" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 31: year=2017.34741097, value=-0.036230859</title></circle>
+<circle cx="1321.53" cy="651.14" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 32: year=2020.00364344, value=-0.07034005</title></circle>
+<circle cx="1148.21" cy="651.03" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 33: year=2018.26456471, value=0.090118025</title></circle>
+<circle cx="813.54" cy="651.29" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 34: year=2014.90646306, value=-0.28989042</title></circle>
+<circle cx="1205.03" cy="650.98" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 35: year=2018.83464657, value=0.15776255</title></circle>
+<circle cx="1003.74" cy="651.06" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 36: year=2016.81491127, value=0.041538452</title></circle>
+<circle cx="1084.02" cy="651.09" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 37: year=2017.62044484, value=0.0070116499</title></circle>
+<circle cx="1187.49" cy="651.08" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 38: year=2018.65868613, value=0.017029255</title></circle>
+<circle cx="1167.54" cy="651.11" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 39: year=2018.45843803, value=-0.031199014</title></circle>
+<circle cx="856.36" cy="651.03" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 40: year=2015.33604887, value=0.082733721</title></circle>
+<circle cx="959.97" cy="651.13" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 42: year=2016.37567958, value=-0.053211802</title></circle>
+<circle cx="1160.44" cy="651.17" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 44: year=2018.38724347, value=-0.11784176</title></circle>
+<circle cx="901.07" cy="651.05" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 46: year=2015.78468144, value=0.059557637</title></circle>
+<circle cx="885.68" cy="651.06" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 47: year=2015.63028446, value=0.04107001</title></circle>
+<circle cx="1263.87" cy="651.21" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 48: year=2019.42502277, value=-0.17458903</title></circle>
+<circle cx="1056.72" cy="650.96" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 49: year=2017.34652352, value=0.1830041</title></circle>
+<circle cx="1122.40" cy="651.15" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 50: year=2018.00550552, value=-0.079905342</title></circle>
+<circle cx="1063.68" cy="651.07" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 52: year=2017.41635248, value=0.02441572</title></circle>
+<circle cx="1314.43" cy="651.14" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 53: year=2019.93236548, value=-0.073002711</title></circle>
+<circle cx="1132.21" cy="651.08" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 54: year=2018.10396783, value=0.019062353</title></circle>
+<circle cx="1302.47" cy="651.12" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 55: year=2019.81238145, value=-0.038430481</title></circle>
+<circle cx="1225.48" cy="651.06" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 56: year=2019.03983743, value=0.050586652</title></circle>
+<circle cx="824.36" cy="651.12" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 57: year=2015.01494656, value=-0.045008618</title></circle>
+<circle cx="839.42" cy="651.14" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 58: year=2015.16613744, value=-0.074377205</title></circle>
+<circle cx="1036.90" cy="651.06" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 59: year=2017.14762207, value=0.036381153</title></circle>
+<circle cx="849.26" cy="651.06" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 60: year=2015.26485792, value=0.036959621</title></circle>
+<circle cx="1140.32" cy="651.10" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 62: year=2018.18538419, value=-0.02095617</title></circle>
+<circle cx="1019.35" cy="651.06" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 63: year=2016.97149928, value=0.03632974</title></circle>
+<circle cx="1056.79" cy="651.10" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 64: year=2017.34720837, value=-0.014319893</title></circle>
+<circle cx="1160.42" cy="651.15" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 65: year=2018.38704087, value=-0.092155235</title></circle>
+<circle cx="1321.51" cy="651.12" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 66: year=2020.00344088, value=-0.046884443</title></circle>
+<circle cx="1106.38" cy="651.20" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 67: year=2017.84481327, value=-0.15326212</title></circle>
+<circle cx="1234.95" cy="651.11" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 68: year=2019.13489515, value=-0.03170722</title></circle>
+<circle cx="1014.93" cy="651.15" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 69: year=2016.92720634, value=-0.082267147</title></circle>
+<circle cx="1263.85" cy="651.11" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 71: year=2019.42482006, value=-0.034872041</title></circle>
+<circle cx="916.40" cy="650.94" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 72: year=2015.93853759, value=0.22381651</title></circle>
+<circle cx="809.59" cy="651.00" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 73: year=2014.86675567, value=0.13024124</title></circle>
+<circle cx="788.35" cy="650.90" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 74: year=2014.65370293, value=0.27984849</title></circle>
+<circle cx="1243.86" cy="651.07" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 75: year=2019.22431620, value=0.031449443</title></circle>
+<circle cx="942.25" cy="650.97" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 76: year=2016.19795474, value=0.18065775</title></circle>
+<circle cx="788.33" cy="650.94" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 77: year=2014.65350042, value=0.21405062</title></circle>
+<circle cx="849.24" cy="651.09" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 79: year=2015.26465526, value=-0.003065492</title></circle>
+<circle cx="1148.23" cy="651.13" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 80: year=2018.26476740, value=-0.055110724</title></circle>
+<circle cx="1225.46" cy="650.98" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 81: year=2019.03963483, value=0.16161213</title></circle>
+<circle cx="901.09" cy="651.14" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 82: year=2015.78488397, value=-0.075265953</title></circle>
+<circle cx="1029.57" cy="651.08" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 83: year=2017.07405222, value=0.0098419723</title></circle>
+<circle cx="933.60" cy="651.08" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 84: year=2016.11107487, value=0.021079389</title></circle>
+<path d="M1157.37,450.71l6,6m-6,0l6,-6" stroke="#bc342d" stroke-width="1.5"><title>row/point 85: year=2018.38655866, value=285.61578</title></path>
+<circle cx="1220.09" cy="650.91" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 86: year=2018.98576865, value=0.25750337</title></circle>
+<circle cx="912.31" cy="651.22" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 87: year=2015.89746231, value=-0.18985013</title></circle>
+<circle cx="1314.48" cy="651.14" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 88: year=2019.93284779, value=-0.06859398</title></circle>
+<circle cx="972.04" cy="651.13" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 89: year=2016.49678691, value=-0.059304754</title></circle>
+<circle cx="953.01" cy="651.24" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 90: year=2016.30585159, value=-0.22168623</title></circle>
+<circle cx="1167.52" cy="651.16" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 91: year=2018.45823536, value=-0.095327169</title></circle>
+<circle cx="856.40" cy="651.10" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 92: year=2015.33653120, value=-0.0086807827</title></circle>
+<circle cx="999.03" cy="651.03" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 93: year=2016.76767856, value=0.084311441</title></circle>
+<circle cx="1045.20" cy="651.00" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 94: year=2017.23089412, value=0.12486908</title></circle>
+<circle cx="1075.14" cy="651.07" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 95: year=2017.53129907, value=0.025564531</title></circle>
+<circle cx="1084.07" cy="651.06" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 96: year=2017.62092717, value=0.044407702</title></circle>
+<circle cx="813.52" cy="651.23" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 97: year=2014.90626048, value=-0.1963326</title></circle>
+<circle cx="1063.70" cy="651.17" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 99: year=2017.41655525, value=-0.1123975</title></circle>
+<circle cx="1117.53" cy="650.95" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 100: year=2017.95670451, value=0.20834725</title></circle>
+<circle cx="933.58" cy="651.11" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 101: year=2016.11087219, value=-0.025326202</title></circle>
+<circle cx="1056.74" cy="651.16" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 102: year=2017.34672614, value=-0.10129157</title></circle>
+<circle cx="916.42" cy="651.13" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 103: year=2015.93874029, value=-0.050884852</title></circle>
+<circle cx="959.90" cy="650.90" r="2.5" fill="#226a93" fill-opacity=".82"><title>row/point 104: year=2016.37499459, value=0.27648324</title></circle>
+</g></svg>

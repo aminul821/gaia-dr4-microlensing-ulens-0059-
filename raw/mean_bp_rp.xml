@@ -1,0 +1,380 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VOTABLE version="1.4" xmlns="http://www.ivoa.net/xml/VOTable/v1.3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/v1.3" xmlns:spec="http://www.ivoa.net/xml/SpectrumModel/v1.01">
+<RESOURCE type="results" utype="spec:Spectrum">
+<TIMESYS ID="time_frame" refposition="BARYCENTER" timeorigin="2455197.5" timescale="TCB"/><TABLE>
+<PARAM arraysize="49" datatype="char" name="citation" ucd="meta.bib" value="https://www.cosmos.esa.int/web/gaia-users/credits">
+<DESCRIPTION>How to cite and acknowledge Gaia:</DESCRIPTION>
+</PARAM>
+<PARAM arraysize="12" datatype="char" name="release" ucd="meta.version" value="Gaia DR4_RC3">
+<DESCRIPTION>Gaia Data Release</DESCRIPTION>
+</PARAM>
+<PARAM arraysize="49" datatype="char" name="help" ucd="meta.ref.url" value="https://www.cosmos.esa.int/web/gaia-users/archive">
+<DESCRIPTION>Tutorials, documentation, and help:</DESCRIPTION>
+</PARAM>
+<PARAM arraysize="54" datatype="char" name="issues" ucd="meta.ref.url" value="https://www.cosmos.esa.int/web/gaia-users/known-issues">
+<DESCRIPTION>Known issues in the data:</DESCRIPTION>
+</PARAM>
+<PARAM arraysize="47" datatype="char" name="data" ucd="meta.ref.url" value="https://www.cosmos.esa.int/web/gaia/data-access">
+<DESCRIPTION>Gaia data:</DESCRIPTION>
+</PARAM>
+<PARAM arraysize="56" datatype="char" name="terms" ucd="meta.ref.url" value="https://www.cosmos.esa.int/web/esdc/terms-and-conditions">
+<DESCRIPTION>Terms and conditions for use of Gaia data:</DESCRIPTION>
+</PARAM>
+<PARAM arraysize="35" datatype="char" name="home" ucd="meta.ref.url" value="https://www.cosmos.esa.int/web/gaia">
+<DESCRIPTION>Gaia mission home:</DESCRIPTION>
+</PARAM>
+<PARAM arraysize="13" datatype="char" name="publisher" ucd="meta.id;meta.curation" value="ESA/Gaia/DPAC">
+<DESCRIPTION>Dataset publisher</DESCRIPTION>
+</PARAM>
+<PARAM arraysize="18" datatype="char" name="creator" ucd="meta.ref" value="Gaia Collaboration">
+<DESCRIPTION>Dataset creator</DESCRIPTION>
+</PARAM>
+<FIELD datatype="long" name="source_id" ucd="meta.id;meta.main">
+<DESCRIPTION>Unique source identifier (unique within a particular Data Release)</DESCRIPTION>
+</FIELD>
+<FIELD datatype="long" name="solution_id" ucd="meta.version">
+<DESCRIPTION>Solution Identifier</DESCRIPTION>
+</FIELD>
+<FIELD datatype="short" name="bp_basis_function_id" ucd="meta.id">
+<DESCRIPTION>Identifier defining the set of basis functions for the BP spectrum representation</DESCRIPTION>
+</FIELD>
+<FIELD datatype="short" name="bp_degrees_of_freedom" ucd="stat.fit.dof">
+<DESCRIPTION>Degrees of freedom for the BP spectrum representation</DESCRIPTION>
+</FIELD>
+<FIELD datatype="short" name="bp_n_parameters" ucd="stat.fit.param">
+<DESCRIPTION>Number of parameters for the BP spectrum representation</DESCRIPTION>
+</FIELD>
+<FIELD datatype="short" name="bp_n_measurements" ucd="meta.number">
+<DESCRIPTION>Number of measurements used for the BP spectrum generation</DESCRIPTION>
+</FIELD>
+<FIELD datatype="short" name="bp_n_rejected_measurements" ucd="meta.number">
+<DESCRIPTION>Number of rejected measurements in the BP spectrum generation</DESCRIPTION>
+</FIELD>
+<FIELD datatype="float" name="bp_standard_deviation" ucd="stat.stdev">
+<DESCRIPTION>Standard deviation for the BP spectrum representation</DESCRIPTION>
+</FIELD>
+<FIELD datatype="float" name="bp_chi_squared" ucd="stat.fit.chi2">
+<DESCRIPTION>Chi squared for the BP spectrum representation</DESCRIPTION>
+</FIELD>
+<FIELD arraysize="*" datatype="double" name="bp_coefficients" ucd="stat.fit.param">
+<DESCRIPTION>Basis function coefficients for the BP spectrum representation</DESCRIPTION>
+</FIELD>
+<FIELD arraysize="*" datatype="float" name="bp_coefficient_errors" ucd="stat.error">
+<DESCRIPTION>Basis function coefficient errors for the BP spectrum representation</DESCRIPTION>
+</FIELD>
+<FIELD arraysize="*" datatype="float" name="bp_coefficient_correlations" ucd="stat.correlation">
+<DESCRIPTION>Correlation matrix for BP coefficients</DESCRIPTION>
+</FIELD>
+<FIELD datatype="short" name="bp_n_relevant_bases" ucd="meta.number">
+<DESCRIPTION>Number of bases that are relevant for the representation of this mean BP spectrum</DESCRIPTION>
+</FIELD>
+<FIELD datatype="float" name="bp_relative_shrinking" ucd="stat.fit.param">
+<DESCRIPTION>Measure of the relative shrinking of the coefficient vector when truncation is applied for the mean BP spectrum</DESCRIPTION>
+</FIELD>
+<FIELD datatype="short" name="rp_basis_function_id" ucd="meta.number">
+<DESCRIPTION>Identifier defining the set of basis functions for the RP spectrum representation</DESCRIPTION>
+</FIELD>
+<FIELD datatype="short" name="rp_degrees_of_freedom" ucd="stat.fit.dof">
+<DESCRIPTION>Degrees of freedom for the RP spectrum representation</DESCRIPTION>
+</FIELD>
+<FIELD datatype="short" name="rp_n_parameters" ucd="stat.fit.param">
+<DESCRIPTION>Number of parameters for the RP spectrum representation</DESCRIPTION>
+</FIELD>
+<FIELD datatype="short" name="rp_n_measurements" ucd="meta.number">
+<DESCRIPTION>Number of measurements used for the RP spectrum generation</DESCRIPTION>
+</FIELD>
+<FIELD datatype="short" name="rp_n_rejected_measurements" ucd="meta.number">
+<DESCRIPTION>Number of rejected measurements in the RP spectrum generation</DESCRIPTION>
+</FIELD>
+<FIELD datatype="float" name="rp_standard_deviation" ucd="stat.stdev">
+<DESCRIPTION>Standard deviation for the RP spectrum representation</DESCRIPTION>
+</FIELD>
+<FIELD datatype="float" name="rp_chi_squared" ucd="stat.fit.chi2">
+<DESCRIPTION>Chi squared for the RP spectrum representation</DESCRIPTION>
+</FIELD>
+<FIELD arraysize="*" datatype="double" name="rp_coefficients" ucd="stat.fit.param">
+<DESCRIPTION>Basis function coefficients for the RP spectrum representation</DESCRIPTION>
+</FIELD>
+<FIELD arraysize="*" datatype="float" name="rp_coefficient_errors" ucd="stat.error">
+<DESCRIPTION>Basis function coefficient errors for the RP spectrum representation</DESCRIPTION>
+</FIELD>
+<FIELD arraysize="*" datatype="float" name="rp_coefficient_correlations" ucd="stat.correlation">
+<DESCRIPTION>Correlation matrix for RP coefficients</DESCRIPTION>
+</FIELD>
+<FIELD datatype="short" name="rp_n_relevant_bases" ucd="meta.number">
+<DESCRIPTION>Number of bases that are relevant for the representation of this mean RP spectrum</DESCRIPTION>
+</FIELD>
+<FIELD datatype="float" name="rp_relative_shrinking" ucd="stat.fit.param">
+<DESCRIPTION>Measure of the relative shrinking of the coefficient vector when truncation is applied for the mean RP spectrum</DESCRIPTION>
+</FIELD>
+<FIELD datatype="short" name="spec_proc_flag" ucd="meta.code.status">
+<DESCRIPTION>Source-level processing information</DESCRIPTION>
+</FIELD>
+<DATA>
+<BINARY2>
+<STREAM encoding='base64'>
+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
+jsQ8/WDOPQU1cTnayMMABT9/+rEAAg==
+</STREAM>
+</BINARY2>
+</DATA>
+</TABLE>
+</RESOURCE>
+</VOTABLE>
